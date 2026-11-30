@@ -1,9 +1,9 @@
 {
   "source": "9News",
-  "generatedAt": "2026-11-30T01:45:29.788207+00:00",
-  "generatedAtLocal": "2026-11-30T12:45:29.788207+11:00",
+  "generatedAt": "2026-11-30T10:53:41.442926+00:00",
+  "generatedAtLocal": "2026-11-30T21:53:41.442926+11:00",
   "localTimezone": "Australia/Sydney",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "e38b6c77ca7d2b7c857c912c2a5320d5",
@@ -12,13 +12,29 @@
       "summary": "The latest Middle East news, articles and analysis from Nine.com.au",
       "publishedAt": null,
       "source": "9News",
-      "fetchedAt": "2026-11-30T01:44:37.238245+00:00",
+      "fetchedAt": "2026-11-30T10:52:56.897596+00:00",
       "publishedAtLocal": null,
-      "fetchedAtLocal": "2026-11-30T12:44:37.238245+11:00",
+      "fetchedAtLocal": "2026-11-30T21:52:56.897596+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "World-news",
       "sourceCategories": [
         "World-news"
+      ]
+    },
+    {
+      "id": "5bf0a1ab2daa21cf3244fa4d9a8f9746",
+      "title": "Australia | Latest News Headlines | Nine.com.au",
+      "link": "https://www.9news.com.au/travel/australia",
+      "summary": "The latest Australia news, articles and analysis from Nine.com.au",
+      "publishedAt": null,
+      "source": "9News",
+      "fetchedAt": "2026-11-30T10:53:01.753763+00:00",
+      "publishedAtLocal": null,
+      "fetchedAtLocal": "2026-11-30T21:53:01.753763+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "Travel",
+      "sourceCategories": [
+        "Travel"
       ]
     }
   ]
