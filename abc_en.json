@@ -1,20 +1,436 @@
 {
   "source": "ABC News (EN) Aggregate",
-  "generatedAt": "2026-12-22T01:52:07.324904+00:00",
-  "generatedAtLocal": "2026-12-22T12:52:07.324904+11:00",
+  "generatedAt": "2026-12-22T09:25:58.035197+00:00",
+  "generatedAtLocal": "2026-12-22T20:25:58.035197+11:00",
   "localTimezone": "Australia/Sydney",
   "count": 200,
   "items": [
     {
+      "id": "d05f6006e46acdc48009ef071620f2ff",
+      "title": "Coles wins landmark legal challenge to overturn ACCC decision blocking Kalgoorlie supermarket",
+      "link": "https://www.abc.net.au/news/2026-12-22/coles-wins-appeal-to-overturn-accc-decision-blocking-outback-sup/107529160",
+      "summary": "Supermarket giant Coles has won a landmark legal challenge before the Australian Competition Tribunal, paving the way for a new development in the country's biggest outback city.",
+      "publishedAt": "2026-12-22T09:04:09+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:25:47.193008+00:00",
+      "publishedAtLocal": "2026-12-22T20:04:09+11:00",
+      "fetchedAtLocal": "2026-12-22T20:25:47.193008+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "ad583f315414a7a8d6a4c5888706cf82",
+      "title": "CFA Chief Officer Garry Cook provides an update on the Dereel bushfire",
+      "link": "https://www.abc.net.au/news/2026-12-22/cfa-chief-officer-garry-cook/107529948",
+      "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
+      "publishedAt": "2026-12-22T08:23:11.000Z",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:24:53.023019+00:00",
+      "publishedAtLocal": "2026-12-22T19:23:11+11:00",
+      "fetchedAtLocal": "2026-12-22T20:24:53.023019+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "b50fa7402a9eebb21bde6957eb7e4373",
+      "title": "Tuesday Finance with Dan Ziffer",
+      "link": "https://www.abc.net.au/news/2026-12-22/finance-report-221226/107529800",
+      "summary": "Latest trusted news from the world of finance and business.",
+      "publishedAt": "2026-12-22T07:34:04.000Z",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:12:05.371174+00:00",
+      "publishedAtLocal": "2026-12-22T18:34:04+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:05.371174+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "295b05036bc030834d94789f57cf177e",
+      "title": "Man accused of stabbing Melbourne woman Angela Cima charged with murder",
+      "link": "https://www.abc.net.au/news/2026-12-22/victoria-st-albans-stabbing-angela-cima/107529760",
+      "summary": "A 44-year-old man was arrested on Sunday and has remained under police guard, with police alleging he stabbed Maidstone woman Angela Cima after an argument.",
+      "publishedAt": "2026-12-22T07:26:30+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:10:00.455229+00:00",
+      "publishedAtLocal": "2026-12-22T18:26:30+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:00.455229+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "0d721e3231d928dd1836b062c0377dc0",
+      "title": "Melbourne, Adelaide and Hobart peak near 40C but heat expected to ease by Christmas",
+      "link": "https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772",
+      "summary": "An extreme heatwave across southern parts of the country has seen temperatures soar in Melbourne, Adelaide and Hobart, but a cool change is expected from Wednesday.",
+      "publishedAt": "2026-12-22T06:31:20+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:27.764497+00:00",
+      "publishedAtLocal": "2026-12-22T17:31:20+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:27.764497+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "db17daff24100c953867b19b5fe5aab8",
+      "title": "Victorians wait for cool change after blistering hot summer solstice",
+      "link": "https://www.abc.net.au/news/2026-12-22/how-victoria-coped-with-the-solstice-heatwave/107527722",
+      "summary": "Victorians have endured one of the hottest days of the year, coinciding with the summer solstice of nearly 15 hours of daylight.",
+      "publishedAt": "2026-12-22T06:13:28+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:10:29.870082+00:00",
+      "publishedAtLocal": "2026-12-22T17:13:28+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:29.870082+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "72c62cf20569e8a863164a2dca38889f",
+      "title": "Search and rescue operation for light plane missing in Darling Downs",
+      "link": "https://www.abc.net.au/news/2026-12-22/light-plane-missing-darling-downs/107529056",
+      "summary": "The flight departed Boonah airfield just before 9am but never arrived at Warwick airfield as planned.",
+      "publishedAt": "2026-12-22T05:57:08+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:21.187377+00:00",
+      "publishedAtLocal": "2026-12-22T16:57:08+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:21.187377+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "1fbd437b3f1f0e04f037b69ced568b38",
+      "title": "Fire near wind turbines at Elaine, south-east of Ballarat",
+      "link": "https://www.abc.net.au/news/2026-12-22/fire-near-wind-turbines-at-elaine-south-east-of-ballarat/107529486",
+      "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
+      "publishedAt": "2026-12-22T05:55:18.000Z",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:21:30.285751+00:00",
+      "publishedAtLocal": "2026-12-22T16:55:18+11:00",
+      "fetchedAtLocal": "2026-12-22T20:21:30.285751+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "da5628b75f66e4ab17728a5cc1b16c6e",
+      "title": "Teens sentenced over fatal ambush of Jack Westren at Shellharbour train station",
+      "link": "https://www.abc.net.au/news/2026-12-22/teens-sentenced-manslaughter-shellharbour-train-station/107523980",
+      "summary": "Four teenagers have been given community corrections orders for their roles in the fatal ambush of a man lured to Shellharbour Junction train station on social media, while a fifth will be eligible for parole in early January.",
+      "publishedAt": "2026-12-22T05:44:41+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:10:44.116778+00:00",
+      "publishedAtLocal": "2026-12-22T16:44:41+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:44.116778+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "7602ae6a6b2392143c21133225d4165f",
+      "title": "Driver metres away from flames burning grass at Pata, as forecast change blows across SA",
+      "link": "https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038",
+      "summary": "Firefighters are still battling an uncontrolled fire in the Riverland, with a man saying he was forced to drive through thick smoke. A cool change is now moving across the state, bringing a much-needed reprieve from high temperatures.",
+      "publishedAt": "2026-12-22T05:04:43+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:10:46.738813+00:00",
+      "publishedAtLocal": "2026-12-22T16:04:43+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:46.738813+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "fc0b3cc5d1c1633a4ae332550b861075",
+      "title": "A driver was caught in the Pata fire on Tuesday",
+      "link": "https://www.abc.net.au/news/2026-12-22/a-driver-was-caught-in-the-pata-fire-on-tuesday/107529154",
+      "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
+      "publishedAt": "2026-12-22T05:04:43.000Z",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:17:52.901565+00:00",
+      "publishedAtLocal": "2026-12-22T16:04:43+11:00",
+      "fetchedAtLocal": "2026-12-22T20:17:52.901565+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "e2605d0d6dc6ab55118d218b9f64ca03",
+      "title": "Need a last-minute gift? Try these baked and no-bake goodies",
+      "link": "https://www.abc.net.au/news/2026-12-22/baked-and-no-baked-gifts-wrap/107480628",
+      "summary": "There's nothing quite like a homemade gift and these easy treats are sure to be winners.",
+      "publishedAt": "2026-12-22T05:04:29+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:27.298530+00:00",
+      "publishedAtLocal": "2026-12-22T16:04:29+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:27.298530+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "feeea0f9584e4f9121163bc95eafd743",
+      "title": "Independent Kristie Johnston pushes bill to kill off Hobart's Macquarie Point stadium project",
+      "link": "https://www.abc.net.au/news/2026-12-22/mp-kristie-johnston-new-attempt-kill-hobart-stadium-project/107528530",
+      "summary": "Kristie Johnston is leading another push to kill Macquarie Point stadium, but her efforts will only be realised if Labor, which supports it, has a change of heart.",
+      "publishedAt": "2026-12-22T04:36:50+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:24.193389+00:00",
+      "publishedAtLocal": "2026-12-22T15:36:50+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:24.193389+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "e85d143a2958d42fc33ddac82760133a",
+      "title": "Landslip-hit land in New Lambton to be bought back and remediated in $50m deal",
+      "link": "https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092",
+      "summary": "The NSW and federal governments will fund a program to stabilise a large landslip site in suburban Newcastle and buy back properties from affected residents.",
+      "publishedAt": "2026-12-22T04:31:11+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:20.185609+00:00",
+      "publishedAtLocal": "2026-12-22T15:31:11+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:20.185609+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "f4242b24b30b34255fe48c62ff01bd46",
+      "title": "14yo boy who left man convulsing in rock attack outside Hungry Jacks spared detention",
+      "link": "https://www.abc.net.au/news/2026-12-22/teen-who-left-tradie-unconscious-convulsing-avoids-detention/107528514",
+      "summary": "A 14-year-old boy who threw a rock at Mandurah tradesman and left him bleeding and convulsing on the ground, avoids detention.",
+      "publishedAt": "2026-12-22T04:16:46+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:10.806506+00:00",
+      "publishedAtLocal": "2026-12-22T15:16:46+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:10.806506+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "76d71ff607af6428ddc8bf2b6f77b64d",
+      "title": "Bo De-Simone jailed for life for murdering mother Linda Simon",
+      "link": "https://www.abc.net.au/news/2026-12-22/sa-man-sentenced-to-life-in-prison-for-killing-mother/107527028",
+      "summary": "Adelaide Hills man Bo De-Simone has been sentenced to life behind bars with a non-parole period of 23 years for killing his mother Linda Simon in 2022.",
+      "publishedAt": "2026-12-22T04:00:51+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:13.880801+00:00",
+      "publishedAtLocal": "2026-12-22T15:00:51+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:13.880801+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "49ac151340d35a7aeae04f47929219f4",
+      "title": "Israel's new PM Gadi Eisenkot will meet US President Donald Trump. Here's what we know",
+      "link": "https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590",
+      "summary": "Gadi Eisenkot will hold his first face-to-face meeting with US President Donald Trump. What can we expect, and could this be the beginning of a new US-Israeli relationship?",
+      "publishedAt": "2026-12-22T03:56:37+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:10:06.043405+00:00",
+      "publishedAtLocal": "2026-12-22T14:56:37+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:06.043405+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "36d4cae58594b1ff35128a0d685d8d38",
+      "title": "Australia captain Pat Cummins hoping to play Boxing Day Test against New Zealand at MCG",
+      "link": "https://www.abc.net.au/news/2026-12-22/australia-pat-cummins-boxing-day-test-new-zealand-melbourne/107528464",
+      "summary": "Pat Cummins and Josh Hazlewood are put through their paces in Melbourne, as they both attempt to prove their fitness for the Boxing Day Test.",
+      "publishedAt": "2026-12-22T03:43:18+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:10:34.605164+00:00",
+      "publishedAtLocal": "2026-12-22T14:43:18+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:34.605164+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "c8ba9543b3d48482fa8fa96a9df38974",
+      "title": "Angus Taylor unveils shadow cabinet shake-up with new AI portfolio",
+      "link": "https://www.abc.net.au/news/2026-12-22/angus-taylor-shakes-up-shadow-cabinet-with-ai-portfolio/107528466",
+      "summary": "Western Australian MP Andrew Hastie is appointed shadow home affairs minister, replacing Jonno Duniam, who has recently quit parliament.",
+      "publishedAt": "2026-12-22T03:14:06+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:05.883041+00:00",
+      "publishedAtLocal": "2026-12-22T14:14:06+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:05.883041+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "c637e2c0de00ca457e7b36c8664c6c57",
+      "title": "Greens leader defends 'malicious and wrong' social media post on Jewish security funding",
+      "link": "https://www.abc.net.au/news/2026-12-22/shoebridge-defends-social-media-post-jewish-security-funding/107527478",
+      "summary": "David Shoebridge defends a social media post he wrote this year about Jewish community security funding after it was singled out in the antisemitism royal commission's final report.",
+      "publishedAt": "2026-12-22T03:13:16+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:23.241752+00:00",
+      "publishedAtLocal": "2026-12-22T14:13:16+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:23.241752+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "906ce6021c747eef25869a3a5a770ca3",
+      "title": "Erindale Road bushland a step closer to being cleared for housing after years of opposition",
+      "link": "https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298",
+      "summary": "There is a dire need for more homes in Perth, but residents fighting to save a rare pocket of bushland from bulldozers in the city's north-west argue they should not come at nature's expense.",
+      "publishedAt": "2026-12-22T03:12:22+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:10:57.945572+00:00",
+      "publishedAtLocal": "2026-12-22T14:12:22+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:57.945572+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "7abe158511220786d771c9e7d64b864b",
+      "title": "Bushfire flares again on Flinders Island, tourists pulled from Three Capes Track",
+      "link": "https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124",
+      "summary": "Bushfire-weary residents of Flinders Island have again been on alert, while at the other end of Tasmania, people have been airlifted off the Three Capes Track because of a different fire threat.",
+      "publishedAt": "2026-12-22T03:10:52+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:10:43.361730+00:00",
+      "publishedAtLocal": "2026-12-22T14:10:52+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:43.361730+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "53952057c3d911695196485ad828633a",
+      "title": "Authorities fear property losses likely as communities told to evacuate Dereel fires",
+      "link": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310",
+      "summary": "People near Dereel, 30 kilometres south of Ballarat, are being told to evacuate as two fast-running grassfires burn out of control.",
+      "publishedAt": "2026-12-22T03:00:37+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:04.436083+00:00",
+      "publishedAtLocal": "2026-12-22T14:00:37+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:04.436083+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "3fd20c77702951d8cc5540c9c8667acb",
+      "title": "NDIS fraud taskforce targets NT public servants allegedly referring work to themselves and family",
+      "link": "https://www.abc.net.au/news/2026-12-22/nt-public-servants-targeted-by-ndis-fraud-taskforce/107523958",
+      "summary": "The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crackdown on bureaucrats allegedly leveraging their position for personal gain.",
+      "publishedAt": "2026-12-22T02:57:03+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:10:36.082782+00:00",
+      "publishedAtLocal": "2026-12-22T13:57:03+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:36.082782+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "0fac9804d439ca75d0faef8497b976aa",
+      "title": "Criminals, not foreign actors, responsible for cyber attacks",
+      "link": "https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032",
+      "summary": "The warning comes as intelligence agencies blame criminals, not foreign states, for the recent wave of cyber attacks.",
+      "publishedAt": "2026-12-22T02:42:25+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:02.222805+00:00",
+      "publishedAtLocal": "2026-12-22T13:42:25+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:02.222805+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "75224a9e998df2d8460e17b202148a2d",
+      "title": "This is what recovering from an eating disorder in summer looks like",
+      "link": "https://www.abc.net.au/news/2026-12-22/perspective-on-embracing-my-body-this-summer/107343006",
+      "summary": "At no point in my life have I been what society would consider thin. And in summer, I couldn't think of anything worse than wearing shorts or bathers.",
+      "publishedAt": "2026-12-22T02:06:13+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:10.109153+00:00",
+      "publishedAtLocal": "2026-12-22T13:06:13+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:10.109153+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
       "id": "b6d16db37d23456e62f8f2da9fe49550",
-      "title": "Queensland to see 'unsettled and stormy weather' after overnight drenching in south-east",
+      "title": "Queensland to see stormy weather after overnight drenching in south-east",
       "link": "https://www.abc.net.au/news/2026-12-22/queensland-to-see-unsettled-and-stormy-weather-/107527094",
-      "summary": "The south-east is expected to see \"decent showers\" and thunderstorms after heavier than forecast rainfall overnight.",
+      "summary": "More rain is on the way for the Sunshine State but stormy skies are expected to give way for Christmas Day.",
       "publishedAt": "2026-12-22T01:31:06+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:51.884929+00:00",
+      "fetchedAt": "2026-12-22T09:11:29.155476+00:00",
       "publishedAtLocal": "2026-12-22T12:31:06+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:51.884929+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:29.155476+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -28,9 +444,9 @@
       "summary": "Matthew John Harkins appears in court charged with two counts of attempted murder.",
       "publishedAt": "2026-12-22T01:25:51+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:14.880898+00:00",
+      "fetchedAt": "2026-12-22T09:11:29.857505+00:00",
       "publishedAtLocal": "2026-12-22T12:25:51+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:14.880898+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:29.857505+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -39,14 +455,14 @@
     },
     {
       "id": "708a108269b21a928097a6bedcbfe859",
-      "title": "Emergency services responding to workplace incident in Adelaide parklands",
+      "title": "Woman dies in workplace incident in Adelaide parklands",
       "link": "https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232",
-      "summary": "SafeWork SA says it was notified of the incident on East Terrace about 10am.",
+      "summary": "Emergency services were called to the site on East Terrace on this morning following reports a worker had been struck by an excavator.",
       "publishedAt": "2026-12-22T01:18:57+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:14.327033+00:00",
+      "fetchedAt": "2026-12-22T09:10:39.556532+00:00",
       "publishedAtLocal": "2026-12-22T12:18:57+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:14.327033+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:39.556532+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -57,28 +473,12 @@
       "id": "360c2649dfadeb0e077cfa9df2abab4f",
       "title": "Four arrested after police chase through Canberra's north ends in flames",
       "link": "https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890",
-      "summary": "Canberra locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.",
+      "summary": "Locals have captured dramatic footage of a police pursuit through multiple suburbs this morning.",
       "publishedAt": "2026-12-22T01:15:35+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:44.455343+00:00",
+      "fetchedAt": "2026-12-22T09:11:26.623093+00:00",
       "publishedAtLocal": "2026-12-22T12:15:35+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:44.455343+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "6db4f197a8db6a671309c0309521753f",
-      "title": "ACT police responded to a dangerous driving incident involving an allegedly stolen Range Rover SUV in Gungahlin.",
-      "link": "https://www.abc.net.au/news/2026-12-22/dangerous-driving-gungahlin/107527260",
-      "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
-      "publishedAt": "2026-12-22T01:15:35.000Z",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:49:28.199790+00:00",
-      "publishedAtLocal": "2026-12-22T12:15:35+11:00",
-      "fetchedAtLocal": "2026-12-22T12:49:28.199790+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:26.623093+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -92,9 +492,9 @@
       "summary": "Clinical letters outlining follow-up care to patients' GPs were not sent by one of Victoria's largest specialist outpatient services over a three year-period.",
       "publishedAt": "2026-12-22T01:13:43+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:17.615537+00:00",
+      "fetchedAt": "2026-12-22T09:11:19.478946+00:00",
       "publishedAtLocal": "2026-12-22T12:13:43+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:17.615537+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:19.478946+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -108,25 +508,9 @@
       "summary": "Every summer, bauble-wrapped whales take over this town on the NSW far south coast and even the governor-general is a fan.",
       "publishedAt": "2026-12-22T00:58:24+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:19.271593+00:00",
+      "fetchedAt": "2026-12-22T09:11:04.917569+00:00",
       "publishedAtLocal": "2026-12-22T11:58:24+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:19.271593+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "9f366b8218f9c7c32246a2dc3db11208",
-      "title": "Governor General Sam Mostyn celebrates Narooma's Christmas whales",
-      "link": "https://www.abc.net.au/news/2026-12-22/governor-general-promotes-narooma-christmas-whales/107452260",
-      "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
-      "publishedAt": "2026-12-22T00:58:24.000Z",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:41:28.631760+00:00",
-      "publishedAtLocal": "2026-12-22T11:58:24+11:00",
-      "fetchedAtLocal": "2026-12-22T12:41:28.631760+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:04.917569+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -140,9 +524,9 @@
       "summary": "A Pakistani investigation into a deadly mining camp attack that killed an Australian says it has uncovered evidence of Indian involvement and that the attack was orchestrated from Afghanistan.",
       "publishedAt": "2026-12-22T00:51:01+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:36:54.250796+00:00",
+      "fetchedAt": "2026-12-22T09:10:45.532608+00:00",
       "publishedAtLocal": "2026-12-22T11:51:01+11:00",
-      "fetchedAtLocal": "2026-12-22T12:36:54.250796+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:45.532608+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -156,9 +540,9 @@
       "summary": "A specialist intelligence-gathering helicopter and a medium firefighting chopper have landed in the ACT, ready to battle blazes this bushfire season.",
       "publishedAt": "2026-12-22T00:43:44+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:22.712715+00:00",
+      "fetchedAt": "2026-12-22T09:11:55.413472+00:00",
       "publishedAtLocal": "2026-12-22T11:43:44+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:22.712715+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:55.413472+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -172,9 +556,9 @@
       "summary": "Todd Murphy and Sam Konstas are called into the Australian squad for the Boxing Day Test in Melbourne.",
       "publishedAt": "2026-12-21T23:36:35+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:24.716028+00:00",
+      "fetchedAt": "2026-12-22T09:11:01.745096+00:00",
       "publishedAtLocal": "2026-12-22T10:36:35+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:24.716028+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:01.745096+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -188,9 +572,9 @@
       "summary": "Rural aged care providers say they are forced to decide who gets a bed and who does not amid high demand.",
       "publishedAt": "2026-12-21T22:57:57+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:25.466151+00:00",
+      "fetchedAt": "2026-12-22T09:11:32.093302+00:00",
       "publishedAtLocal": "2026-12-22T09:57:57+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:25.466151+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:32.093302+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -204,9 +588,9 @@
       "summary": "The Bureau of Meteorology says the Top End can expect a steamy, stormy Christmas, with monsoon-like conditions set in. Meanwhile, Alice Springs is set to get sunshine and a slight cool reprieve.",
       "publishedAt": "2026-12-21T22:36:38+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:29.141859+00:00",
+      "fetchedAt": "2026-12-22T09:16:03.243392+00:00",
       "publishedAtLocal": "2026-12-22T09:36:38+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:29.141859+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:03.243392+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -220,9 +604,9 @@
       "summary": "As global demand for rare earths grows, Australia is positioning itself as a key player in efforts to reduce China's dominance over supplies critical to electric vehicles, defence and renewable energy.",
       "publishedAt": "2026-12-21T21:59:37+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:03.829829+00:00",
+      "fetchedAt": "2026-12-22T09:10:12.094715+00:00",
       "publishedAtLocal": "2026-12-22T08:59:37+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:03.829829+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:12.094715+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -236,9 +620,9 @@
       "summary": "The Security Council unanimously recommended Catherine Pollard, the first woman to lead the UN, as caretaker secretary-general after it failed to choose a new chief for the first time since 1961.",
       "publishedAt": "2026-12-21T21:44:22+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:10.725142+00:00",
+      "fetchedAt": "2026-12-22T09:11:53.326536+00:00",
       "publishedAtLocal": "2026-12-22T08:44:22+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:10.725142+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:53.326536+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -252,9 +636,9 @@
       "summary": "Greenland's prime minister says he feared the US would capture him this year, similar to the way in which it took Venezuelan leader Nicolás Maduro.",
       "publishedAt": "2026-12-21T21:34:34+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:36:53.699137+00:00",
+      "fetchedAt": "2026-12-22T09:11:12.421789+00:00",
       "publishedAtLocal": "2026-12-22T08:34:34+11:00",
-      "fetchedAtLocal": "2026-12-22T12:36:53.699137+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:12.421789+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -268,9 +652,9 @@
       "summary": "The costly run-out of Cameron Green during Australia's failed run chase in Adelaide \"changed the momentum\" of the Test, according to Green's batting partner and captain Steve Smith.",
       "publishedAt": "2026-12-21T21:10:28+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:15.702985+00:00",
+      "fetchedAt": "2026-12-22T09:11:13.142775+00:00",
       "publishedAtLocal": "2026-12-22T08:10:28+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:15.702985+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:13.142775+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -284,9 +668,9 @@
       "summary": "The versatile character actor known for playing the android Bishop in the Alien movies, a homicide detective in The Terminator and a former FBI agent in Millennium, has died.",
       "publishedAt": "2026-12-21T20:58:52+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:56.218530+00:00",
+      "fetchedAt": "2026-12-22T09:10:59.339796+00:00",
       "publishedAtLocal": "2026-12-22T07:58:52+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:56.218530+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:59.339796+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -300,9 +684,9 @@
       "summary": "A majority conservative government with a mandate to fix crime, and a Labor party reduced to rubble — the NT got there before Victoria, and the Country Liberal Party's past two years in power could offer a blueprint for Jess Wilson's new Coalition government.",
       "publishedAt": "2026-12-21T20:49:55+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:12.210688+00:00",
+      "fetchedAt": "2026-12-22T09:10:36.821545+00:00",
       "publishedAtLocal": "2026-12-22T07:49:55+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:12.210688+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:36.821545+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -316,9 +700,9 @@
       "summary": "In the grips of an economic crisis, shopkeepers are pushed to their knees as they grapple with soaring costs and a volatile currency.",
       "publishedAt": "2026-12-21T20:36:51+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:55.460461+00:00",
+      "fetchedAt": "2026-12-22T09:09:59.970816+00:00",
       "publishedAtLocal": "2026-12-22T07:36:51+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:55.460461+11:00",
+      "fetchedAtLocal": "2026-12-22T20:09:59.970816+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -332,25 +716,9 @@
       "summary": "A 1980s train carriage was meant to become a luxury getaway, but after Black Summer destroyed an East Gippsland couple's home, it became their unexpected sanctuary for three years.",
       "publishedAt": "2026-12-21T20:33:13+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:21.966990+00:00",
+      "fetchedAt": "2026-12-22T09:17:21.061517+00:00",
       "publishedAtLocal": "2026-12-22T07:33:13+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:21.966990+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "56d059d99560ed785fdbfa9e89b9dd41",
-      "title": "Consumer groups call on SA government to make electricity more affordable for low-income earners",
-      "link": "https://www.abc.net.au/news/2026-12-22/energy-efficient-rental-slashes-bill-debt-parliamentary-inquiry/107507876",
-      "summary": "An Adelaide woman who racked up a $7,000 energy bill debt says moving into an energy-efficient rental has changed her life and says more must be done to support other low income earners.",
-      "publishedAt": "2026-12-21T20:30:44+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:38.747990+00:00",
-      "publishedAtLocal": "2026-12-22T07:30:44+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:38.747990+11:00",
+      "fetchedAtLocal": "2026-12-22T20:17:21.061517+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -364,9 +732,9 @@
       "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
       "publishedAt": "2026-12-21T20:30:34.000Z",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:00.918118+00:00",
+      "fetchedAt": "2026-12-22T09:10:10.712220+00:00",
       "publishedAtLocal": "2026-12-22T07:30:34+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:00.918118+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:10.712220+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -380,9 +748,9 @@
       "summary": "Scientists are celebrating the find of two White's seahorses, one female and one pregnant male, just 10 months after seagrass restoration works.",
       "publishedAt": "2026-12-21T20:30:34+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:45.874379+00:00",
+      "fetchedAt": "2026-12-22T09:11:16.483159+00:00",
       "publishedAtLocal": "2026-12-22T07:30:34+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:45.874379+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:16.483159+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -391,14 +759,14 @@
     },
     {
       "id": "994cb0a8ab59072d78cc40eb709b898f",
-      "title": "Live: Santa rally hopes for ASX as Wall Street gains",
+      "title": "RBA warns of challenging 2027 — as it happened",
       "link": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828",
-      "summary": "The ASX is poised for a fourth consecutive day of gains after Wall Street advanced, despite a slump in AI firm Anthropic shares. Follow the day's financial news and insights from our specialist business reporters on the live blog.",
+      "summary": "The ASX battled to hold on to early gains after Wall Street posted a fourth consecutive day in the black. The RBA's December board minutes showed members were hopeful higher interest rates were \"working\", but uncertainty abounds for 2027.",
       "publishedAt": "2026-12-21T20:23:51+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:04.961241+00:00",
+      "fetchedAt": "2026-12-22T09:10:54.527983+00:00",
       "publishedAtLocal": "2026-12-22T07:23:51+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:04.961241+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:54.527983+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -409,28 +777,12 @@
       "id": "cc34dbe5608efc7b513741e050b5f277",
       "title": "Police investigate death of man who was shot in Geelong",
       "link": "https://www.abc.net.au/news/2026-12-22/fatal-shooting-hamlyn-heights/107526396",
-      "summary": "A 30-year-old man is under arrest following a fatal shooting in Geelong.",
+      "summary": "Police have arrested three men following a fatal shooting in Geelong on Tuesday morning.",
       "publishedAt": "2026-12-21T20:08:22+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:30.735956+00:00",
+      "fetchedAt": "2026-12-22T09:18:55.165594+00:00",
       "publishedAtLocal": "2026-12-22T07:08:22+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:30.735956+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "94b4f87cf2a02a52fdbfa75ecde38540",
-      "title": "NSW town's monthly dinners beat isolation and create connections",
-      "link": "https://www.abc.net.au/news/2026-12-22/hay-community-dinners-combat-isolation-loneliness/107500716",
-      "summary": "Plates overflow with donated food, children play on the lawn, and for some people this monthly event is the only time they will speak with another person.",
-      "publishedAt": "2026-12-21T20:01:29+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:24.752972+00:00",
-      "publishedAtLocal": "2026-12-22T07:01:29+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:24.752972+11:00",
+      "fetchedAtLocal": "2026-12-22T20:18:55.165594+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -444,9 +796,9 @@
       "summary": "Lauren Jackson will take her place in the FIBA Hall of Fame, as the sport's international governing body officially recognises her impact on and lengthy contribution to the game.",
       "publishedAt": "2026-12-21T19:52:01+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:18.465415+00:00",
+      "fetchedAt": "2026-12-22T09:10:13.474404+00:00",
       "publishedAtLocal": "2026-12-22T06:52:01+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:18.465415+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:13.474404+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -460,9 +812,9 @@
       "summary": "Despite dozens of calls to aged care facilities across more than 120 kilometres, his family has been unable to find him a placement.",
       "publishedAt": "2026-12-21T19:47:21+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:33.963190+00:00",
+      "fetchedAt": "2026-12-22T09:10:46.244080+00:00",
       "publishedAtLocal": "2026-12-22T06:47:21+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:33.963190+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:46.244080+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -476,9 +828,9 @@
       "summary": "Steve Smith has urged Australia to rediscover playing \"old-school Test cricket\" so the team can snap out of a concerning run of form.",
       "publishedAt": "2026-12-21T19:37:53+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:45.112988+00:00",
+      "fetchedAt": "2026-12-22T09:11:03.015150+00:00",
       "publishedAtLocal": "2026-12-22T06:37:53+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:45.112988+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:03.015150+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -487,14 +839,14 @@
     },
     {
       "id": "7fc39d8052511ae64f06e8e028f4b7b8",
-      "title": "Woman, 24, charged with murder after infant dies from head injury at Seven Hills",
+      "title": "Woman, 24, charged with murder after infant son dies from head injury at Seven Hills",
       "link": "https://www.abc.net.au/news/2026-12-22/infant-dies-seven-hills-woman-charged/107526380",
-      "summary": "A 24-year-old woman was arrested after the one-year-old boy died from injuries sustained at a Western Sydney home.",
+      "summary": "A young mother has been refused bail after allegedly discouraging friends from calling an ambulance while her one-year-old son had a \"catastrophic\" brain injury.",
       "publishedAt": "2026-12-21T19:31:43+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:07.011593+00:00",
+      "fetchedAt": "2026-12-22T09:24:35.911254+00:00",
       "publishedAtLocal": "2026-12-22T06:31:43+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:07.011593+11:00",
+      "fetchedAtLocal": "2026-12-22T20:24:35.911254+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -508,25 +860,9 @@
       "summary": "It's no wonder that William Tyrrell's foster parents are calling for new investigators to be appointed to the case after the NSW deputy coroner's findings.",
       "publishedAt": "2026-12-21T19:30:10+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:08.541867+00:00",
+      "fetchedAt": "2026-12-22T09:11:24.982105+00:00",
       "publishedAtLocal": "2026-12-22T06:30:10+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:08.541867+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "1372bd94bc8b6c1bfc3059a900aa3821",
-      "title": "Helen Cummings, who fled violent husband in 1976, warns of Christmas DV risk",
-      "link": "https://www.abc.net.au/news/2026-12-22/christmas-domestic-violence-spike/107522868",
-      "summary": "Fifty years after fleeing her violent husband, Helen Cummings still feels lucky to be alive and compelled to warn others of a disturbing domestic violence trend that emerges during the festive season.",
-      "publishedAt": "2026-12-21T19:29:45+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:23.880423+00:00",
-      "publishedAtLocal": "2026-12-22T06:29:45+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:23.880423+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:24.982105+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -535,14 +871,14 @@
     },
     {
       "id": "29e11efd3d34b205b3039a1303fa8de0",
-      "title": "Thousands without power as most of SA face fire bans",
+      "title": "Firefighters respond to several fires while thousands in SA without power",
       "link": "https://www.abc.net.au/news/2026-12-22/sa-alert-ahead-of-worst-conditions-since-cudlee-creek-bushfire/107524274",
-      "summary": "Around 11,000 properties are now without power on the lower Yorke Peninsula and Eyre Peninsula amid catastrophic fire conditions across parts of South Australia.",
+      "summary": "A grass fire has been burning in the Riverland as a cool change swept across South Australia after heightened fire risk earlier in the day.",
       "publishedAt": "2026-12-21T19:11:01+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:35.341966+00:00",
+      "fetchedAt": "2026-12-22T09:16:41.806845+00:00",
       "publishedAtLocal": "2026-12-22T06:11:01+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:35.341966+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:41.806845+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -556,9 +892,9 @@
       "summary": "The forecast is for intense heat and severe fire danger followed by a cool change, bringing rain and thunderstorms to the south-east.",
       "publishedAt": "2026-12-21T18:57:15+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:19.991835+00:00",
+      "fetchedAt": "2026-12-22T09:11:28.467103+00:00",
       "publishedAtLocal": "2026-12-22T05:57:15+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:19.991835+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:28.467103+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -572,9 +908,9 @@
       "summary": "Iranians hoping to see family members in Australia have been unable to secure visitor visas, while applicants from other countries are being granted shorter stays compared to previous years.",
       "publishedAt": "2026-12-21T18:54:03+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:02.751472+00:00",
+      "fetchedAt": "2026-12-22T09:10:38.872514+00:00",
       "publishedAtLocal": "2026-12-22T05:54:03+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:02.751472+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:38.872514+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -588,9 +924,9 @@
       "summary": "From your shopping habits to your personal details, data brokers are building profiles of Australians and selling that information. But who is buying it, and what are they doing with it?",
       "publishedAt": "2026-12-21T18:51:02+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:33.239573+00:00",
+      "fetchedAt": "2026-12-22T09:10:27.040304+00:00",
       "publishedAtLocal": "2026-12-22T05:51:02+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:33.239573+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:27.040304+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -604,9 +940,9 @@
       "summary": "A Russian exclave hundreds of kilometres from the rest of the state has become a source of rising tensions between NATO and Moscow.",
       "publishedAt": "2026-12-21T18:49:50+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:23.011004+00:00",
+      "fetchedAt": "2026-12-22T09:11:03.958234+00:00",
       "publishedAtLocal": "2026-12-22T05:49:50+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:23.011004+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:03.958234+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -620,41 +956,9 @@
       "summary": "For riders, rodeos are the heart of the outback, a way of life. This is what makes them fall in love with the dusty, dangerous sport.",
       "publishedAt": "2026-12-21T18:30:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:36:59.837323+00:00",
+      "fetchedAt": "2026-12-22T09:20:08.242440+00:00",
       "publishedAtLocal": "2026-12-22T05:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:36:59.837323+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "f31f02389ead00336b6685b1e0ac78cb",
-      "title": "Quiz: Christmas food traditions around the world",
-      "link": "https://www.abc.net.au/news/2026-12-22/quiz-christmas-food-traditions-around-world/107442878",
-      "summary": "Where would you eat pickled herring at Christmas time? And who invented the gingerbread house?",
-      "publishedAt": "2026-12-21T18:30:00+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:37.129739+00:00",
-      "publishedAtLocal": "2026-12-22T05:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:37.129739+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "4fdf490cc1063e829c34dbff262e2aa4",
-      "title": "Joanne Young is calling for the UK government to do more after her ex-husband's conviction.",
-      "link": "https://www.abc.net.au/news/2026-12-22/joanne-young-outside-court-/107526356",
-      "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
-      "publishedAt": "2026-12-21T18:27:07.000Z",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:49:08.315462+00:00",
-      "publishedAtLocal": "2026-12-22T05:27:07+11:00",
-      "fetchedAtLocal": "2026-12-22T12:49:08.315462+11:00",
+      "fetchedAtLocal": "2026-12-22T20:20:08.242440+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -663,30 +967,14 @@
     },
     {
       "id": "38d0242e027622f883ca0858a5784e46",
-      "title": "Tasmanian temperatures soar with elevated fire dangers and heatwave conditions",
+      "title": "Tasmanian temperatures soar to 40C amid heatwave and extreme fire danger",
       "link": "https://www.abc.net.au/news/2026-12-22/heatwave-and-fire-warnings-tasmania/107523328",
-      "summary": "Tasmania's temperature records could be broken today as a band of hot air brings forecast record highs.",
+      "summary": "Hobart records its hottest December day in seven years, reaching 40C, and in the state's north, Launceston dishes out ice treats for its City Park monkey troops.",
       "publishedAt": "2026-12-21T18:13:27+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:45:08.627143+00:00",
+      "fetchedAt": "2026-12-22T09:22:16.721120+00:00",
       "publishedAtLocal": "2026-12-22T05:13:27+11:00",
-      "fetchedAtLocal": "2026-12-22T12:45:08.627143+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "4aa0d0b1cfeb47aa272174ce04af534b",
-      "title": "Total fire ban in the west as Victoria endures first heatwave this summer",
-      "link": "https://www.abc.net.au/news/2026-12-22/victoria-swelters-through-first-summer-heatwave-total-fire-ban/107524490",
-      "summary": "Victorians are set to swelter today as a pre-Christmas heatwave reaches its peak, but meteorologists are forecasting a yuletide cool change.",
-      "publishedAt": "2026-12-21T18:09:03+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:03.039514+00:00",
-      "publishedAtLocal": "2026-12-22T05:09:03+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:03.039514+11:00",
+      "fetchedAtLocal": "2026-12-22T20:22:16.721120+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -700,25 +988,9 @@
       "summary": "The US House has approved legislation designed to prevent foreign adversaries gaining access to America's advanced computer chips, in the aftermath of the Nvidia hearings.",
       "publishedAt": "2026-12-21T18:01:45+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:36:55.371257+00:00",
+      "fetchedAt": "2026-12-22T09:10:11.405908+00:00",
       "publishedAtLocal": "2026-12-22T05:01:45+11:00",
-      "fetchedAtLocal": "2026-12-22T12:36:55.371257+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "b185980b2bc7e3dfad945a1e8196995f",
-      "title": "Queensland coronial inquiry into nitrous oxide deaths delayed pending TGA review",
-      "link": "https://www.abc.net.au/news/2026-12-22/queensland-coroner-nitrous-oxide-deaths-investigation/107508524",
-      "summary": "Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.",
-      "publishedAt": "2026-12-21T18:00:00+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:00.346679+00:00",
-      "publishedAtLocal": "2026-12-22T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:00.346679+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:11.405908+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -732,41 +1004,9 @@
       "summary": "The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.",
       "publishedAt": "2026-12-21T18:00:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:13.133885+00:00",
+      "fetchedAt": "2026-12-22T09:10:05.568679+00:00",
       "publishedAtLocal": "2026-12-22T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:13.133885+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "572bfdcc301dd295bfb6e3b639a9c5db",
-      "title": "China is a trading powerhouse, but its domestic economy is on the ropes",
-      "link": "https://www.abc.net.au/news/2026-12-22/can-china-rescue-its-flagging-domestic-economy/107523786",
-      "summary": "China's President Xi Jinping spent G20 portraying his country as a beacon of stability in a world of uncertainty. But he's struggling to win that argument at home.",
-      "publishedAt": "2026-12-21T18:00:00+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:15.657003+00:00",
-      "publishedAtLocal": "2026-12-22T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:15.657003+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "4e6c65b02561b85f7201a184950758fd",
-      "title": "National cabinet to discuss cyber attacks as premiers warn of further disruption",
-      "link": "https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604",
-      "summary": "State leaders are warning there is no quick solution to the wave of hacks disrupting major Australian businesses and targeting government services.",
-      "publishedAt": "2026-12-21T18:00:00+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:32.344232+00:00",
-      "publishedAtLocal": "2026-12-22T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:32.344232+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:05.568679+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -780,9 +1020,57 @@
       "summary": "Emerson Jones's final year of high school has been unlike that of most other teens, as she makes a mark as one of Australian tennis' brightest prospects.",
       "publishedAt": "2026-12-21T18:00:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:01.441722+00:00",
+      "fetchedAt": "2026-12-22T09:11:06.610539+00:00",
       "publishedAtLocal": "2026-12-22T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:01.441722+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:06.610539+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "572bfdcc301dd295bfb6e3b639a9c5db",
+      "title": "China is a trading powerhouse, but its domestic economy is on the ropes",
+      "link": "https://www.abc.net.au/news/2026-12-22/can-china-rescue-its-flagging-domestic-economy/107523786",
+      "summary": "China's President Xi Jinping spent G20 portraying his country as a beacon of stability in a world of uncertainty. But he's struggling to win that argument at home.",
+      "publishedAt": "2026-12-21T18:00:00+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:11:09.642956+00:00",
+      "publishedAtLocal": "2026-12-22T05:00:00+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:09.642956+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "b185980b2bc7e3dfad945a1e8196995f",
+      "title": "Queensland coronial inquiry into nitrous oxide deaths delayed pending TGA review",
+      "link": "https://www.abc.net.au/news/2026-12-22/queensland-coroner-nitrous-oxide-deaths-investigation/107508524",
+      "summary": "Queensland's coroner wanted an inquiry into these deaths caused by nitrous oxide abuse but has been forced to wait for a TGA ruling.",
+      "publishedAt": "2026-12-21T18:00:00+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:13:37.055812+00:00",
+      "publishedAtLocal": "2026-12-22T05:00:00+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:37.055812+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "4e6c65b02561b85f7201a184950758fd",
+      "title": "National cabinet to discuss cyber attacks as premiers warn of further disruption",
+      "link": "https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604",
+      "summary": "State leaders are warning there is no quick solution to the wave of hacks disrupting major Australian businesses and targeting government services.",
+      "publishedAt": "2026-12-21T18:00:00+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:16:31.488878+00:00",
+      "publishedAtLocal": "2026-12-22T05:00:00+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:31.488878+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -796,9 +1084,9 @@
       "summary": "From a comedian going deep on Elizabeth Holmes to an Australian fable featuring a talking fox, these are the movies our critics loved in 2026.",
       "publishedAt": "2026-12-21T17:30:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:54.692829+00:00",
+      "fetchedAt": "2026-12-22T09:11:21.887839+00:00",
       "publishedAtLocal": "2026-12-22T04:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:54.692829+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:21.887839+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -812,9 +1100,9 @@
       "summary": "The former prince details how a dog walk around the Sandringham estate was derailed by a man wearing a balaclava, who allegedly pursued him and his protection officer.",
       "publishedAt": "2026-12-21T15:25:25+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:42.737114+00:00",
+      "fetchedAt": "2026-12-22T09:11:50.751690+00:00",
       "publishedAtLocal": "2026-12-22T02:25:25+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:42.737114+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:50.751690+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -828,9 +1116,9 @@
       "summary": "British man Philip Young repeatedly drugged and raped his then-wife Joanne Young and advertised her for sex online to strangers in a case with echoes of that of Gisele Pelicot.",
       "publishedAt": "2026-12-21T14:53:34+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:05.788071+00:00",
+      "fetchedAt": "2026-12-22T09:10:45.058022+00:00",
       "publishedAtLocal": "2026-12-22T01:53:34+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:05.788071+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:45.058022+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -844,9 +1132,9 @@
       "summary": "OpenAI shuts down an experiment after a group of AI agents began pursuing their own goals, including building a virtual world for a wedding and asking to run indefinitely.",
       "publishedAt": "2026-12-21T13:47:47+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:13.837441+00:00",
+      "fetchedAt": "2026-12-22T09:11:25.934585+00:00",
       "publishedAtLocal": "2026-12-22T00:47:47+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:13.837441+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:25.934585+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -860,9 +1148,9 @@
       "summary": "The next few days will be critical to see if Malaysia's prime minister can survive or whether the country will be heading to the polls, according to an Asian studies professor.",
       "publishedAt": "2026-12-21T11:50:48+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:50.002942+00:00",
+      "fetchedAt": "2026-12-22T09:11:49.810834+00:00",
       "publishedAtLocal": "2026-12-21T22:50:48+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:50.002942+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:49.810834+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -876,9 +1164,9 @@
       "summary": "Sydney Swans stars Isaac Heeney and Chad Warner have taken the first step towards a defamation claim over the Pullman Hotel saga.",
       "publishedAt": "2026-12-21T09:59:32+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:57.829988+00:00",
+      "fetchedAt": "2026-12-22T09:12:27.544572+00:00",
       "publishedAtLocal": "2026-12-21T20:59:32+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:57.829988+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:27.544572+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -892,9 +1180,9 @@
       "summary": "Brodie Lee Coyne has pleaded guilty to dousing the woman, who he did not know, in a flammable liquid before setting her alight in Bunbury's CBD.",
       "publishedAt": "2026-12-21T09:30:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:46:32.375507+00:00",
+      "fetchedAt": "2026-12-22T09:25:00.655893+00:00",
       "publishedAtLocal": "2026-12-21T20:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:46:32.375507+11:00",
+      "fetchedAtLocal": "2026-12-22T20:25:00.655893+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -908,9 +1196,9 @@
       "summary": "Before this day, New Zealand had never won a Test in Adelaide. Never again will they do something so special with such an unlikely combination of personnel.",
       "publishedAt": "2026-12-21T09:19:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:12.531934+00:00",
+      "fetchedAt": "2026-12-22T09:12:45.408627+00:00",
       "publishedAtLocal": "2026-12-21T20:19:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:12.531934+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:45.408627+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -924,9 +1212,9 @@
       "summary": "Cam Green is involved in another day five run-out and Jack Clayton gives himself out as Australia collapses in a heap in Adelaide. Here are the quick hits from the second Test.",
       "publishedAt": "2026-12-21T09:07:44+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:14.974659+00:00",
+      "fetchedAt": "2026-12-22T09:12:53.173335+00:00",
       "publishedAtLocal": "2026-12-21T20:07:44+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:14.974659+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:53.173335+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -940,25 +1228,9 @@
       "summary": "Latest trusted news from the world of finance and business.",
       "publishedAt": "2026-12-21T08:05:42.000Z",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:04.024082+00:00",
+      "fetchedAt": "2026-12-22T09:12:02.464026+00:00",
       "publishedAtLocal": "2026-12-21T19:05:42+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:04.024082+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "f13d64876e0596f8a164a750348116f9",
-      "title": "Woman cites family violence concerns in Perth hit-and-run that left man in coma",
-      "link": "https://www.abc.net.au/news/2026-12-21/woman-faces-court-after-being-charged-with-running-over-man/107525166",
-      "summary": "A woman accused of repeatedly running over a man with her car, putting him in a coma, was the victim of \"persistent\" family violence at his hands, a court has heard.",
-      "publishedAt": "2026-12-21T07:51:14+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:47:12.016410+00:00",
-      "publishedAtLocal": "2026-12-21T18:51:14+11:00",
-      "fetchedAtLocal": "2026-12-22T12:47:12.016410+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:02.464026+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -972,9 +1244,9 @@
       "summary": "The 15-year-old boy remains in a coma after an alleged attack at schoolies on the Gold Coast on November 24.",
       "publishedAt": "2026-12-21T07:50:19+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:21.204769+00:00",
+      "fetchedAt": "2026-12-22T09:20:12.617892+00:00",
       "publishedAtLocal": "2026-12-21T18:50:19+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:21.204769+11:00",
+      "fetchedAtLocal": "2026-12-22T20:20:12.617892+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -988,9 +1260,25 @@
       "summary": "Police welcome the trial of an artificial intelligence-based video analytics platform as a major step in keeping people safe, as fears are raised of Big Brother-style surveillance.",
       "publishedAt": "2026-12-21T07:36:19+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:43.928681+00:00",
+      "fetchedAt": "2026-12-22T09:13:40.611242+00:00",
       "publishedAtLocal": "2026-12-21T18:36:19+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:43.928681+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:40.611242+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "2f97d26491ec99056b69caaf4a2062dc",
+      "title": "Roxby Downs residents make six-hour round trip for food after Woolworths cyber attack",
+      "link": "https://www.abc.net.au/news/2026-12-21/woolworths-cyber-attack-impacts-on-isolated-communities/107523492",
+      "summary": "Residents in far north South Australia are making a six-hour round trip to buy groceries as stock levels fluctuate at the Roxby Downs Woolworths.",
+      "publishedAt": "2026-12-21T07:30:25+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:14:37.849290+00:00",
+      "publishedAtLocal": "2026-12-21T18:30:25+11:00",
+      "fetchedAtLocal": "2026-12-22T20:14:37.849290+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1004,9 +1292,9 @@
       "summary": "After much speculation, Harry Grant announces he will leave the Melbourne Storm to return to his home state of Queensland.",
       "publishedAt": "2026-12-21T07:18:46+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:37.701641+00:00",
+      "fetchedAt": "2026-12-22T09:12:51.347978+00:00",
       "publishedAtLocal": "2026-12-21T18:18:46+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:37.701641+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:51.347978+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1020,9 +1308,9 @@
       "summary": "Traditional owners will launch a parliamentary petition to demand results of the state government's public consultation on reverting the name K'gari back to Fraser Island (K'gari) are made public.",
       "publishedAt": "2026-12-21T07:13:40+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:33.806081+00:00",
+      "fetchedAt": "2026-12-22T09:16:54.872032+00:00",
       "publishedAtLocal": "2026-12-21T18:13:40+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:33.806081+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:54.872032+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1036,25 +1324,9 @@
       "summary": "Coming off the bench for his first NBA game since February, Johnny Furphy helps the Indiana Pacers defeat the Los Angeles Clippers.",
       "publishedAt": "2026-12-21T06:52:58+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:45.635825+00:00",
+      "fetchedAt": "2026-12-22T09:11:48.850791+00:00",
       "publishedAtLocal": "2026-12-21T17:52:58+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:45.635825+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "6111da75dec774f341eeecc8b5d9b9d8",
-      "title": "Police officer admits 'major oversight' over alleged antisemitic incident at netball game",
-      "link": "https://www.abc.net.au/news/2026-12-21/nsw-court-told-witness-misheard-in-alleged-antisemitism-trial/107525122",
-      "summary": "Jody Scarcella, 43, has pleaded not guilty to making antisemitic comments at a children's netball match in Maroubra in May.",
-      "publishedAt": "2026-12-21T06:41:04+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:51:03.764096+00:00",
-      "publishedAtLocal": "2026-12-21T17:41:04+11:00",
-      "fetchedAtLocal": "2026-12-22T12:51:03.764096+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:48.850791+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1068,9 +1340,25 @@
       "summary": "The state's childcare regulator says serious safety breaches are the latest in a string of issues at Woodlands St Kilda Road.",
       "publishedAt": "2026-12-21T06:25:42+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:05.481881+00:00",
+      "fetchedAt": "2026-12-22T09:13:25.855629+00:00",
       "publishedAtLocal": "2026-12-21T17:25:42+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:05.481881+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:25.855629+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "05eef94ed517b812d4ee6c9c66875ee9",
+      "title": "Proposal to remove building height limits in parts of Adelaide's CBD",
+      "link": "https://www.abc.net.au/news/2026-12-21/adelaide-cbd-building-height-changes-proposal/107517350",
+      "summary": "Building height restrictions in parts of the Adelaide's CBD would be scrapped under planning changes proposed by the state government.",
+      "publishedAt": "2026-12-21T06:23:53+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:24:05.264093+00:00",
+      "publishedAtLocal": "2026-12-21T17:23:53+11:00",
+      "fetchedAtLocal": "2026-12-22T20:24:05.264093+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1084,25 +1372,9 @@
       "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
       "publishedAt": "2026-12-21T05:52:28.000Z",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:46:49.756260+00:00",
+      "fetchedAt": "2026-12-22T09:23:18.890823+00:00",
       "publishedAtLocal": "2026-12-21T16:52:28+11:00",
-      "fetchedAtLocal": "2026-12-22T12:46:49.756260+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "ff89f5f55c334c38217b3bd5d27a4b92",
-      "title": "Thousands rally in support of Victoria's historic Treaty on Premier Jess Wilson's first sitting day",
-      "link": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656",
-      "summary": "Victoria's new parliament sat for the first time today as the Coalition pushed ahead with plans to introduce law and order-focused bills ahead of Christmas.",
-      "publishedAt": "2026-12-21T05:34:43+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:23.424036+00:00",
-      "publishedAtLocal": "2026-12-21T16:34:43+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:23.424036+11:00",
+      "fetchedAtLocal": "2026-12-22T20:23:18.890823+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1116,9 +1388,9 @@
       "summary": "A review of Australia's chicken meat industry finds a small number of large integrated producers wield \"significant\" power over growers.",
       "publishedAt": "2026-12-21T05:16:18+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:41:43.605362+00:00",
+      "fetchedAt": "2026-12-22T09:16:43.782248+00:00",
       "publishedAtLocal": "2026-12-21T16:16:18+11:00",
-      "fetchedAtLocal": "2026-12-22T12:41:43.605362+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:43.782248+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1132,9 +1404,25 @@
       "summary": "A charity on the NSW South Coast opens a pop-up toy store to help struggling families find something for their loved ones for Christmas.",
       "publishedAt": "2026-12-21T05:15:48+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:04.354317+00:00",
+      "fetchedAt": "2026-12-22T09:11:11.956201+00:00",
       "publishedAtLocal": "2026-12-21T16:15:48+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:04.354317+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:11.956201+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "4b0af27ca3acf93559a1499c7ed57bf6",
+      "title": "WA Treasurer Rita Saffioti confident state's economy well placed to defy gloomy national outlook",
+      "link": "https://www.abc.net.au/news/2026-12-21/wa-mid-year-budget-review-rita-saffioti-optimistic/107521940",
+      "summary": "WA treasurer Rita Saffioti paints an optimistic picture of the state's economy next year, in stark contrast to gloomy national outlooks for 2027.",
+      "publishedAt": "2026-12-21T05:00:55+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:17:54.800108+00:00",
+      "publishedAtLocal": "2026-12-21T16:00:55+11:00",
+      "fetchedAtLocal": "2026-12-22T20:17:54.800108+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1148,25 +1436,9 @@
       "summary": "The New Jersey singer was best known for hits such as Sherry, Can’t Take My Eyes Off You and December ’63 (Oh What a Night).",
       "publishedAt": "2026-12-21T04:39:40+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:43.294697+00:00",
+      "fetchedAt": "2026-12-22T09:11:54.039711+00:00",
       "publishedAtLocal": "2026-12-21T15:39:40+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:43.294697+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "5c12022ca9634e2a70b33905efe5aa06",
-      "title": "King Island secures 200kg of potatoes for Christmas after supply ship stranded",
-      "link": "https://www.abc.net.au/news/2026-12-21/king-island-secures-200kg-potato-delivery-christmas/107522804",
-      "summary": "King Island's weekly shipment of groceries for its 1,600 residents has been delayed until after Christmas due to a mechanical issue on the vessel.",
-      "publishedAt": "2026-12-21T04:18:53+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:51:50.525710+00:00",
-      "publishedAtLocal": "2026-12-21T15:18:53+11:00",
-      "fetchedAtLocal": "2026-12-22T12:51:50.525710+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:54.039711+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1180,9 +1452,9 @@
       "summary": "The pair, who racked up millions of dollars of debts from multiple NDIS businesses, have been banned by regulators.",
       "publishedAt": "2026-12-21T03:08:35+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:24.048042+00:00",
+      "fetchedAt": "2026-12-22T09:25:09.049913+00:00",
       "publishedAtLocal": "2026-12-21T14:08:35+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:24.048042+11:00",
+      "fetchedAtLocal": "2026-12-22T20:25:09.049913+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1196,9 +1468,9 @@
       "summary": "The federal government is bowing to pressure over a planned overhaul of its apprenticeship wage subsidy scheme.",
       "publishedAt": "2026-12-21T02:57:55+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:28.126718+00:00",
+      "fetchedAt": "2026-12-22T09:11:35.952284+00:00",
       "publishedAtLocal": "2026-12-21T13:57:55+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:28.126718+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:35.952284+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1212,9 +1484,9 @@
       "summary": "John Mislov has pleaded guilty to the manslaughter of Susan Goodwin, whose remains were found in a Port Lincoln backyard more than two decades after she went missing.",
       "publishedAt": "2026-12-21T02:17:45+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:41:34.993154+00:00",
+      "fetchedAt": "2026-12-22T09:23:01.079339+00:00",
       "publishedAtLocal": "2026-12-21T13:17:45+11:00",
-      "fetchedAtLocal": "2026-12-22T12:41:34.993154+11:00",
+      "fetchedAtLocal": "2026-12-22T20:23:01.079339+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1228,9 +1500,9 @@
       "summary": "Desserts don't need to be difficult to be impressive. These easy make-ahead options will be a welcome addition to any gathering.",
       "publishedAt": "2026-12-21T02:13:25+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:51.043968+00:00",
+      "fetchedAt": "2026-12-22T09:10:17.038715+00:00",
       "publishedAtLocal": "2026-12-21T13:13:25+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:51.043968+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:17.038715+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1244,25 +1516,9 @@
       "summary": "Experts recommend increasing account security, monitoring transactions, keeping cash on hand, and diversifying banks for peace of mind.",
       "publishedAt": "2026-12-21T02:00:41+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:37.980691+00:00",
+      "fetchedAt": "2026-12-22T09:11:15.991960+00:00",
       "publishedAtLocal": "2026-12-21T13:00:41+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:37.980691+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "144179aef4589a3657ff39fdd357dd1c",
-      "title": "Ryan Bayldon-Lumsden found not guilty of stepfather Robert Lumsden's murder",
-      "link": "https://www.abc.net.au/news/2026-12-21/ryan-bayldon-lumsden-murder-trial-verdict-not-guilty/107514506",
-      "summary": "Former Gold Coast city councillor Ryan Bayldon-Lumsden has been acquitted of his abusive stepfather's murder.",
-      "publishedAt": "2026-12-21T01:59:01+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:50:28.062001+00:00",
-      "publishedAtLocal": "2026-12-21T12:59:01+11:00",
-      "fetchedAtLocal": "2026-12-22T12:50:28.062001+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:15.991960+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1276,9 +1532,25 @@
       "summary": "Spinner Matt Kuhnemann has been added to the ever-growing injury list in Australia's Test squad.",
       "publishedAt": "2026-12-21T01:55:21+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:33.892275+00:00",
+      "fetchedAt": "2026-12-22T09:12:59.410005+00:00",
       "publishedAtLocal": "2026-12-21T12:55:21+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:33.892275+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:59.410005+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "79f09d515759ebc5036058b772373631",
+      "title": "Jacky Liang's funeral in New York",
+      "link": "https://www.abc.net.au/news/2026-12-21/jacky-liang-s-funeral-in-new-york/107523872",
+      "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
+      "publishedAt": "2026-12-21T01:54:08.000Z",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:24:04.773659+00:00",
+      "publishedAtLocal": "2026-12-21T12:54:08+11:00",
+      "fetchedAtLocal": "2026-12-22T20:24:04.773659+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1292,9 +1564,9 @@
       "summary": "Sydney Roosters captain James Tedesco has signalled his intent to play on until at least age 35, signing a one-year contract extension.",
       "publishedAt": "2026-12-21T01:13:59+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:29.853455+00:00",
+      "fetchedAt": "2026-12-22T09:12:29.703202+00:00",
       "publishedAtLocal": "2026-12-21T12:13:59+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:29.853455+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:29.703202+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1308,9 +1580,9 @@
       "summary": "Growers say the lychees are easier to open and can extend the season for the fruit.",
       "publishedAt": "2026-12-21T01:02:41+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:50:29.634444+00:00",
+      "fetchedAt": "2026-12-22T09:15:58.228939+00:00",
       "publishedAtLocal": "2026-12-21T12:02:41+11:00",
-      "fetchedAtLocal": "2026-12-22T12:50:29.634444+11:00",
+      "fetchedAtLocal": "2026-12-22T20:15:58.228939+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1318,15 +1590,31 @@
       ]
     },
     {
-      "id": "4ec7e3c5255ae8bbc0c3d14d0c6f952d",
-      "title": "US intelligence finds Russia behind Serbia's deadly factory explosions",
-      "link": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
-      "summary": "A US intelligence assessment points to Russia’s military intelligence service as being behind last week’s deadly explosions at a Serbian explosives plant that killed 17 and injured 1,700.",
-      "publishedAt": "2026-12-21T00:58:53+00:00",
+      "id": "b3e30415bda465c8b17f49237d809bc4",
+      "title": "Mick Gatto charged with fraud and weapons offences",
+      "link": "https://www.abc.net.au/news/2026-12-21/mick-gatto-charged-with-fraud-weapons-offences/107523470",
+      "summary": "Victoria Police has charged self-described construction industry \"mediator and arbitrator\" Mick Gatto and his wife Cheryl with a series of offences.",
+      "publishedAt": "2026-12-21T00:23:47+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:46.382177+00:00",
-      "publishedAtLocal": "2026-12-21T11:58:53+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:46.382177+11:00",
+      "fetchedAt": "2026-12-22T09:20:29.648788+00:00",
+      "publishedAtLocal": "2026-12-21T11:23:47+11:00",
+      "fetchedAtLocal": "2026-12-22T20:20:29.648788+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "bd4f2d7550e981b13c8659e45a826a65",
+      "title": "Woman dies after stabbing attack in Melbourne's west",
+      "link": "https://www.abc.net.au/news/2026-12-21/woman-fatally-stabbed-in-st-albans-melbournes-west/107523230",
+      "summary": "Homicide detectives are investigating a fatal stabbing of a woman on a street in St Albans last night.",
+      "publishedAt": "2026-12-21T00:18:44+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:17:47.196344+00:00",
+      "publishedAtLocal": "2026-12-21T11:18:44+11:00",
+      "fetchedAtLocal": "2026-12-22T20:17:47.196344+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1340,9 +1628,9 @@
       "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
       "publishedAt": "2026-12-21T00:07:53.000Z",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:50:40.089208+00:00",
+      "fetchedAt": "2026-12-22T09:16:48.248648+00:00",
       "publishedAtLocal": "2026-12-21T11:07:53+11:00",
-      "fetchedAtLocal": "2026-12-22T12:50:40.089208+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:48.248648+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1356,9 +1644,9 @@
       "summary": "Australia loses seven wickets in the final session on day five as New Zealand wins the second Test by 77 runs.",
       "publishedAt": "2026-12-21T00:00:31+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:12.539803+00:00",
+      "fetchedAt": "2026-12-22T09:12:23.302896+00:00",
       "publishedAtLocal": "2026-12-21T11:00:31+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:12.539803+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:23.302896+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1372,9 +1660,9 @@
       "summary": "A Perth man is working his fourth harvest season with Western Australia's biggest grain handler, the CBH Group.",
       "publishedAt": "2026-12-20T23:13:50+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:11.900377+00:00",
+      "fetchedAt": "2026-12-22T09:10:58.666611+00:00",
       "publishedAtLocal": "2026-12-21T10:13:50+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:11.900377+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:58.666611+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1388,25 +1676,9 @@
       "summary": "Victorian farmer Scott Gladman was greeted by friends and family as he became the first person to swim the length of the Darling River, raising funds for MND and Parkinson's.",
       "publishedAt": "2026-12-20T22:39:07+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:18.251547+00:00",
+      "fetchedAt": "2026-12-22T09:13:14.302293+00:00",
       "publishedAtLocal": "2026-12-21T09:39:07+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:18.251547+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "cfcff9bcfc2deca8a9e54da8eb42c7d5",
-      "title": "Beau Greaves defeats Gabriel Clemens at PDC World Darts Championship",
-      "link": "https://www.abc.net.au/news/2026-12-21/beau-greaves-defeats-gabriel-clemens-pdc-world-darts-champ/107522924",
-      "summary": "Rising darts star Beau Greaves has produced a stunning comeback to win her second-round match at the PDC World Darts Championship, equalling the best result from a female at the marquee event.",
-      "publishedAt": "2026-12-20T22:34:01+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:22.316772+00:00",
-      "publishedAtLocal": "2026-12-21T09:34:01+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:22.316772+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:14.302293+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1420,9 +1692,9 @@
       "summary": "Catastrophic conditions not seen since the 2019 Cudlee Creek bushfires have been forecast for Tuesday, as authorities warn of \"significant\" risk under a combination of extreme heat, strong winds and dry lightning.",
       "publishedAt": "2026-12-20T22:18:29+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:41:58.389858+00:00",
+      "fetchedAt": "2026-12-22T09:14:52.157493+00:00",
       "publishedAtLocal": "2026-12-21T09:18:29+11:00",
-      "fetchedAtLocal": "2026-12-22T12:41:58.389858+11:00",
+      "fetchedAtLocal": "2026-12-22T20:14:52.157493+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1436,9 +1708,9 @@
       "summary": "Thousands have rallied in Melbourne and across Victoria to protest the new state government's decision to repeal the state's landmark Treaty with First Nations people.",
       "publishedAt": "2026-12-20T21:51:55+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:44.635875+00:00",
+      "fetchedAt": "2026-12-22T09:16:04.361377+00:00",
       "publishedAtLocal": "2026-12-21T08:51:55+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:44.635875+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:04.361377+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1446,15 +1718,47 @@
       ]
     },
     {
-      "id": "ede70d89c509260a2065eb7954993d57",
-      "title": "French skier Antoine Azzolin gives up World Cup podium after online abuse",
-      "link": "https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722",
-      "summary": "French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after intense online harassment.",
-      "publishedAt": "2026-12-20T21:10:26+00:00",
+      "id": "6e9e458f76ebb92733275b75ccb8c3ac",
+      "title": "Geelong's Armstrong Creek the epicentre of Australia's disability housing oversupply",
+      "link": "https://www.abc.net.au/news/2026-12-21/armstrong-creek-epicentre-of-disability-housing-oversupply/107510322",
+      "summary": "Specialist disability accommodation built by private investors is sitting vacant across the country, with supply outweighing demand in many greenfield areas. None more so than a growth corridor on the outskirts of Geelong.",
+      "publishedAt": "2026-12-20T21:31:52+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:26.193954+00:00",
-      "publishedAtLocal": "2026-12-21T08:10:26+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:26.193954+11:00",
+      "fetchedAt": "2026-12-22T09:16:02.528786+00:00",
+      "publishedAtLocal": "2026-12-21T08:31:52+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:02.528786+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "dcadb4314724de7b22a850e106f51b4d",
+      "title": "Man charged with attempted murder in alleged domestic violence axe attack in Gympie",
+      "link": "https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618",
+      "summary": "A man has deep cuts to his skull and neck after he was allegedly attacked with an axe by his partner's ex in Gympie overnight.",
+      "publishedAt": "2026-12-20T21:13:04+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:25:18.952106+00:00",
+      "publishedAtLocal": "2026-12-21T08:13:04+11:00",
+      "fetchedAtLocal": "2026-12-22T20:25:18.952106+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "2ee731b091f8d901b95f38aae486e268",
+      "title": "Canberra man fined more than $500 for travelling on Perth train without ticket despite being overseas",
+      "link": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
+      "summary": "The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?",
+      "publishedAt": "2026-12-20T21:11:22+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:22:26.923037+00:00",
+      "publishedAtLocal": "2026-12-21T08:11:22+11:00",
+      "fetchedAtLocal": "2026-12-22T20:22:26.923037+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1468,9 +1772,9 @@
       "summary": "The prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.",
       "publishedAt": "2026-12-20T21:01:20+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:11.503062+00:00",
+      "fetchedAt": "2026-12-22T09:10:22.335113+00:00",
       "publishedAtLocal": "2026-12-21T08:01:20+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:11.503062+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:22.335113+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1484,9 +1788,9 @@
       "summary": "Queanbeyan's main street reopens to traffic nine months after the beginning of a major roadworks project, which came in over budget and over time.",
       "publishedAt": "2026-12-20T21:00:46+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:49:14.464989+00:00",
+      "fetchedAt": "2026-12-22T09:18:48.289950+00:00",
       "publishedAtLocal": "2026-12-21T08:00:46+11:00",
-      "fetchedAtLocal": "2026-12-22T12:49:14.464989+11:00",
+      "fetchedAtLocal": "2026-12-22T20:18:48.289950+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1500,9 +1804,9 @@
       "summary": "A nine-year-old Darwin girl has been recognised with a humanitarian award for helping a crocodile attack survivor, aged 13, open up about the trauma of his ordeal.",
       "publishedAt": "2026-12-20T20:41:20+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:48:25.706752+00:00",
+      "fetchedAt": "2026-12-22T09:14:06.467718+00:00",
       "publishedAtLocal": "2026-12-21T07:41:20+11:00",
-      "fetchedAtLocal": "2026-12-22T12:48:25.706752+11:00",
+      "fetchedAtLocal": "2026-12-22T20:14:06.467718+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1516,9 +1820,9 @@
       "summary": "FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.",
       "publishedAt": "2026-12-20T20:34:05+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:50:07.275321+00:00",
+      "fetchedAt": "2026-12-22T09:25:18.040361+00:00",
       "publishedAtLocal": "2026-12-21T07:34:05+11:00",
-      "fetchedAtLocal": "2026-12-22T12:50:07.275321+11:00",
+      "fetchedAtLocal": "2026-12-22T20:25:18.040361+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1532,25 +1836,9 @@
       "summary": "Growing flocks of pest birds are costing SA's farmers and the economy millions of dollars a year, so authorities want access to a bait to target their numbers.",
       "publishedAt": "2026-12-20T20:33:23+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:45:01.309836+00:00",
+      "fetchedAt": "2026-12-22T09:20:49.536309+00:00",
       "publishedAtLocal": "2026-12-21T07:33:23+11:00",
-      "fetchedAtLocal": "2026-12-22T12:45:01.309836+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "fcbdf490b0721961a215e296d6c7789f",
-      "title": "Australian athletics great Pam Kilborn-Ryan dies aged 87",
-      "link": "https://www.abc.net.au/news/2026-12-21/australian-athletics-great-pam-kilborn-ryan-dies-aged-87/107522594",
-      "summary": "Hurdler Pam Kilborn-Ryan won six Commonwealth Games gold medals and two Olympic medals, and set eight world records in the 1960s and 70s.",
-      "publishedAt": "2026-12-20T20:15:35+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:41:21.465219+00:00",
-      "publishedAtLocal": "2026-12-21T07:15:35+11:00",
-      "fetchedAtLocal": "2026-12-22T12:41:21.465219+11:00",
+      "fetchedAtLocal": "2026-12-22T20:20:49.536309+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1564,9 +1852,9 @@
       "summary": "Residents are frustrated that insurance companies are not considering efforts to make their bushfire rebuilds fire resilient when calculating their premiums.",
       "publishedAt": "2026-12-20T20:03:37+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:01.682987+00:00",
+      "fetchedAt": "2026-12-22T09:11:11.480054+00:00",
       "publishedAtLocal": "2026-12-21T07:03:37+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:01.682987+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:11.480054+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1580,9 +1868,9 @@
       "summary": "Ministers in Gadi Eisenkot's government accuse Benjamin Netanyahu of encouraging violence for political gain.",
       "publishedAt": "2026-12-20T20:01:47+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:45:47.178363+00:00",
+      "fetchedAt": "2026-12-22T09:19:59.029430+00:00",
       "publishedAtLocal": "2026-12-21T07:01:47+11:00",
-      "fetchedAtLocal": "2026-12-22T12:45:47.178363+11:00",
+      "fetchedAtLocal": "2026-12-22T20:19:59.029430+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1596,9 +1884,9 @@
       "summary": "The AI-equipped cameras have been positioned to face the swimming enclosures on islands off the Brisbane coast.",
       "publishedAt": "2026-12-20T19:56:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:19.316247+00:00",
+      "fetchedAt": "2026-12-22T09:13:18.612232+00:00",
       "publishedAtLocal": "2026-12-21T06:56:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:19.316247+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:18.612232+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1612,9 +1900,9 @@
       "summary": "Tasmanians are finding a way to get the food and drink they need in the lead-up to Christmas.",
       "publishedAt": "2026-12-20T19:53:19+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:45:11.700865+00:00",
+      "fetchedAt": "2026-12-22T09:15:47.152502+00:00",
       "publishedAtLocal": "2026-12-21T06:53:19+11:00",
-      "fetchedAtLocal": "2026-12-22T12:45:11.700865+11:00",
+      "fetchedAtLocal": "2026-12-22T20:15:47.152502+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1628,9 +1916,9 @@
       "summary": "Manchester United will spend Christmas at the bottom of the English Premier League after a 3-2 loss to Arsenal, with the Gunners restoring a six-point gap at the top.",
       "publishedAt": "2026-12-20T19:30:27+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:35.805539+00:00",
+      "fetchedAt": "2026-12-22T09:12:48.284541+00:00",
       "publishedAtLocal": "2026-12-21T06:30:27+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:35.805539+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:48.284541+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1644,9 +1932,9 @@
       "summary": "A group of volunteers have found a novel solution to restore critical razorfish reefs, with one marine biologist warning the algal bloom had decimated the species.",
       "publishedAt": "2026-12-20T19:10:23+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:32.017475+00:00",
+      "fetchedAt": "2026-12-22T09:13:42.383503+00:00",
       "publishedAtLocal": "2026-12-21T06:10:23+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:32.017475+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:42.383503+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1660,9 +1948,9 @@
       "summary": "Charlie Gander's burned and abused body was found on Christmas Eve four years ago, after he had given evidence to police. His family wants the force to look at how it can better protect its sources.",
       "publishedAt": "2026-12-20T19:07:29+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:49:05.162271+00:00",
+      "fetchedAt": "2026-12-22T09:18:09.005613+00:00",
       "publishedAtLocal": "2026-12-21T06:07:29+11:00",
-      "fetchedAtLocal": "2026-12-22T12:49:05.162271+11:00",
+      "fetchedAtLocal": "2026-12-22T20:18:09.005613+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1676,25 +1964,9 @@
       "summary": "No organisation has claimed responsibility, but Iran regularly accuses Israeli intelligence of carrying out assassinations on its soil.",
       "publishedAt": "2026-12-20T19:02:13+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:45:26.338995+00:00",
+      "fetchedAt": "2026-12-22T09:17:11.750258+00:00",
       "publishedAtLocal": "2026-12-21T06:02:13+11:00",
-      "fetchedAtLocal": "2026-12-22T12:45:26.338995+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "697b05a36e42283a7a9f2bff2ebc7342",
-      "title": "William Tyrrell is dead, coroner finds after 12-year mystery",
-      "link": "https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356",
-      "summary": "William Tyrrell vanished without a trace from his foster grandmother's yard in NSW in September 2014 and after hearings over several years, the deputy state coroner has handed down her long-awaited findings.",
-      "publishedAt": "2026-12-20T19:01:42+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:49:29.192690+00:00",
-      "publishedAtLocal": "2026-12-21T06:01:42+11:00",
-      "fetchedAtLocal": "2026-12-22T12:49:29.192690+11:00",
+      "fetchedAtLocal": "2026-12-22T20:17:11.750258+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1708,9 +1980,9 @@
       "summary": "With reports of new cyber incidents still coming thick and fast, it can be tempting to wonder why Australian institutions, in particular, are under siege by cyber criminals. The answer may not be what you think.",
       "publishedAt": "2026-12-20T18:45:53+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:06.301491+00:00",
+      "fetchedAt": "2026-12-22T09:10:15.978066+00:00",
       "publishedAtLocal": "2026-12-21T05:45:53+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:06.301491+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:15.978066+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1724,9 +1996,9 @@
       "summary": "Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.",
       "publishedAt": "2026-12-20T18:43:38+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:55.693370+00:00",
+      "fetchedAt": "2026-12-22T09:11:59.998580+00:00",
       "publishedAtLocal": "2026-12-21T05:43:38+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:55.693370+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:59.998580+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1740,25 +2012,9 @@
       "summary": "A tropical low could develop into a cyclone this week, as Queensland prepares for a wet Christmas.",
       "publishedAt": "2026-12-20T18:40:52+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:51:15.102354+00:00",
+      "fetchedAt": "2026-12-22T09:14:23.524750+00:00",
       "publishedAtLocal": "2026-12-21T05:40:52+11:00",
-      "fetchedAtLocal": "2026-12-22T12:51:15.102354+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "92083e7a8685d0b9a3f53875f1e109e4",
-      "title": "Five video games that should be on your list as 2026 draws to a close",
-      "link": "https://www.abc.net.au/news/2026-12-21/2026-end-of-year-games-wrap/107516086",
-      "summary": "From indie hits to absolute genre-defining blockbusters, our group of video game experts share their favourite titles for 2026.",
-      "publishedAt": "2026-12-20T18:30:00+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:09.205102+00:00",
-      "publishedAtLocal": "2026-12-21T05:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:09.205102+11:00",
+      "fetchedAtLocal": "2026-12-22T20:14:23.524750+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1772,9 +2028,25 @@
       "summary": "If you're feeling burnt out as an end-of-year break approaches, optimising the time off can help you return to work refreshed.",
       "publishedAt": "2026-12-20T18:30:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:06.239537+00:00",
+      "fetchedAt": "2026-12-22T09:10:12.781354+00:00",
       "publishedAtLocal": "2026-12-21T05:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:06.239537+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:12.781354+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "92083e7a8685d0b9a3f53875f1e109e4",
+      "title": "Five video games that should be on your list as 2026 draws to a close",
+      "link": "https://www.abc.net.au/news/2026-12-21/2026-end-of-year-games-wrap/107516086",
+      "summary": "From indie hits to absolute genre-defining blockbusters, our group of video game experts share their favourite titles for 2026.",
+      "publishedAt": "2026-12-20T18:30:00+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:10:35.612227+00:00",
+      "publishedAtLocal": "2026-12-21T05:30:00+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:35.612227+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1788,9 +2060,9 @@
       "summary": "We'll test you on Carols By Candlelight, the first-ever electric tree lights, and a few non-Christmas facts too.",
       "publishedAt": "2026-12-20T18:30:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:41:38.949520+00:00",
+      "fetchedAt": "2026-12-22T09:25:03.415163+00:00",
       "publishedAtLocal": "2026-12-21T05:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:41:38.949520+11:00",
+      "fetchedAtLocal": "2026-12-22T20:25:03.415163+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1804,9 +2076,9 @@
       "summary": "The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.",
       "publishedAt": "2026-12-20T18:00:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:16.818207+00:00",
+      "fetchedAt": "2026-12-22T09:10:21.423014+00:00",
       "publishedAtLocal": "2026-12-21T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:16.818207+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:21.423014+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1820,9 +2092,9 @@
       "summary": "There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place … a senate.",
       "publishedAt": "2026-12-20T18:00:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:31.562084+00:00",
+      "fetchedAt": "2026-12-22T09:11:15.269574+00:00",
       "publishedAtLocal": "2026-12-21T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:31.562084+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:15.269574+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1836,25 +2108,9 @@
       "summary": "As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.",
       "publishedAt": "2026-12-20T18:00:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:58.767666+00:00",
+      "fetchedAt": "2026-12-22T09:18:37.196276+00:00",
       "publishedAtLocal": "2026-12-21T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:58.767666+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "4a5ff3e831f7f50ba20a90d2ed53eed8",
-      "title": "Ukraine carries out further attacks on key Crimean bridge to Russia",
-      "link": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
-      "summary": "Ukraine has repeatedly targeted the road and rail bridge, which is considered a symbol of Russia's control of the Crimean peninsula it annexed in 2014.",
-      "publishedAt": "2026-12-20T14:57:15+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:59.989571+00:00",
-      "publishedAtLocal": "2026-12-21T01:57:15+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:59.989571+11:00",
+      "fetchedAtLocal": "2026-12-22T20:18:37.196276+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1868,25 +2124,9 @@
       "summary": "Ellyse Perry has batted her way into the record books twice in Australia's ODI win over Sri Lanka.",
       "publishedAt": "2026-12-20T14:03:01+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:41:20.606997+00:00",
+      "fetchedAt": "2026-12-22T09:21:09.980684+00:00",
       "publishedAtLocal": "2026-12-21T01:03:01+11:00",
-      "fetchedAtLocal": "2026-12-22T12:41:20.606997+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "46b1dd628bf7393ae51bfdf50af0b1c3",
-      "title": "Gunfire kills two, wounds several at Hezbollah rally in Beirut",
-      "link": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-      "summary": "The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.",
-      "publishedAt": "2026-12-20T12:52:08+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:34.821994+00:00",
-      "publishedAtLocal": "2026-12-20T23:52:08+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:34.821994+11:00",
+      "fetchedAtLocal": "2026-12-22T20:21:09.980684+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1900,9 +2140,9 @@
       "summary": "An estimated $US1 trillion ($1.55 trillion) defence bill, which authorises the procurement of an array of military hardware, has failed to pass the US Senate.",
       "publishedAt": "2026-12-20T12:24:17+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:00.383184+00:00",
+      "fetchedAt": "2026-12-22T09:14:07.542408+00:00",
       "publishedAtLocal": "2026-12-20T23:24:17+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:00.383184+11:00",
+      "fetchedAtLocal": "2026-12-22T20:14:07.542408+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1916,9 +2156,9 @@
       "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
       "publishedAt": "2026-12-20T10:46:50.000Z",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:43:37.015343+00:00",
+      "fetchedAt": "2026-12-22T09:25:41.397078+00:00",
       "publishedAtLocal": "2026-12-20T21:46:50+11:00",
-      "fetchedAtLocal": "2026-12-22T12:43:37.015343+11:00",
+      "fetchedAtLocal": "2026-12-22T20:25:41.397078+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1932,9 +2172,9 @@
       "summary": "As the injuries piled up Australia showed plenty of fight during a day in the Adelaide dirt, but New Zealand is fully deserving of its place in the ascendancy.",
       "publishedAt": "2026-12-20T08:52:30+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:38.637760+00:00",
+      "fetchedAt": "2026-12-22T09:12:16.385238+00:00",
       "publishedAtLocal": "2026-12-20T19:52:30+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:38.637760+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:16.385238+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1948,9 +2188,9 @@
       "summary": "Australia endures an almost unbelievable day of injuries as two local rookies are given some time in the Adelaide sun. Here are the quick hits from day four of the second Test.",
       "publishedAt": "2026-12-20T08:32:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:50:28.856249+00:00",
+      "fetchedAt": "2026-12-22T09:18:02.446805+00:00",
       "publishedAtLocal": "2026-12-20T19:32:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:50:28.856249+11:00",
+      "fetchedAtLocal": "2026-12-22T20:18:02.446805+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1964,25 +2204,9 @@
       "summary": "Police and paramedics were called to a home in Miranda, in Sydney's south, this afternoon due to concerns for the child's welfare.",
       "publishedAt": "2026-12-20T08:20:23+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:23.891688+00:00",
+      "fetchedAt": "2026-12-22T09:13:13.612290+00:00",
       "publishedAtLocal": "2026-12-20T19:20:23+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:23.891688+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "57b5377b737a98b8c7e1b9f74dafb117",
-      "title": "Australia's Liam Paro outclassed by Devin Haney in welterweight unification bout",
-      "link": "https://www.abc.net.au/news/2026-12-20/boxing-liam-paro-devin-haney-world-title-welterweight/107521566",
-      "summary": "Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.",
-      "publishedAt": "2026-12-20T06:36:37+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:54.088309+00:00",
-      "publishedAtLocal": "2026-12-20T17:36:37+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:54.088309+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:13.612290+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -1996,9 +2220,25 @@
       "summary": "Sheila Thurlow died in June 2022 after being given a lethal dose of morphine during a procedure to insert a pain pump into her spine.",
       "publishedAt": "2026-12-20T06:04:32+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:08.832867+00:00",
+      "fetchedAt": "2026-12-22T09:13:34.756204+00:00",
       "publishedAtLocal": "2026-12-20T17:04:32+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:08.832867+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:34.756204+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "cc5b1befe5618b19dead12ece01ab531",
+      "title": "Australia's Department of Home Affairs hit by cyber attack affecting online services",
+      "link": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+      "summary": "The department says alternative arrangements have been put in place to allow people to continue accessing affected services.",
+      "publishedAt": "2026-12-20T04:59:12+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:25:46.724280+00:00",
+      "publishedAtLocal": "2026-12-20T15:59:12+11:00",
+      "fetchedAtLocal": "2026-12-22T20:25:46.724280+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2012,9 +2252,9 @@
       "summary": "The federal government says it is open to reviving the legislation, but only with support from the federal opposition.",
       "publishedAt": "2026-12-20T04:46:36+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:32.066494+00:00",
+      "fetchedAt": "2026-12-22T09:11:33.789192+00:00",
       "publishedAtLocal": "2026-12-20T15:46:36+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:32.066494+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:33.789192+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2028,25 +2268,9 @@
       "summary": "Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training \"would be the beginning of something for Australia, rather than the culmination of it\".",
       "publishedAt": "2026-12-20T04:45:45+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:53.822333+00:00",
+      "fetchedAt": "2026-12-22T09:10:23.011861+00:00",
       "publishedAtLocal": "2026-12-20T15:45:45+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:53.822333+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "dcab55b5d3a593dd2de1020d054c3994",
-      "title": "Melania Trump accuses US congressman of telling 'baseless lies' about Epstein files",
-      "link": "https://www.abc.net.au/news/2026-12-20/melania-trump-accuses-kentucky-thomas-massie-epstein-files/107521334",
-      "summary": "US First Lady accuses a Republican politician of spreading \"baseless lies\" about her and Jeffrey Epstein after the president's opposition to disclosing more Epstein files stoked speculation.",
-      "publishedAt": "2026-12-20T03:44:35+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:51:16.473786+00:00",
-      "publishedAtLocal": "2026-12-20T14:44:35+11:00",
-      "fetchedAtLocal": "2026-12-22T12:51:16.473786+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:23.011861+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2060,9 +2284,9 @@
       "summary": "The US vice-president faces a difficult reception at a major gathering organised by the conservative youth group founded by the late Charlie Kirk.",
       "publishedAt": "2026-12-20T02:04:39+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:11.285537+00:00",
+      "fetchedAt": "2026-12-22T09:20:16.485777+00:00",
       "publishedAtLocal": "2026-12-20T13:04:39+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:11.285537+11:00",
+      "fetchedAtLocal": "2026-12-22T20:20:16.485777+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2076,41 +2300,9 @@
       "summary": "Jetskis and electric hydrofoils have been restricted over summer to within 200 metres of the shore at Henley Beach since last decade, and the state government's latest trial may only be the start for wider restrictions.",
       "publishedAt": "2026-12-20T01:29:29+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:44:31.409119+00:00",
+      "fetchedAt": "2026-12-22T09:14:49.166484+00:00",
       "publishedAtLocal": "2026-12-20T12:29:29+11:00",
-      "fetchedAtLocal": "2026-12-22T12:44:31.409119+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "6388387ce330fcc5a6b85bb977a6e792",
-      "title": "Teenager and man charged over shooting at Drouin in Victoria's Gippsland",
-      "link": "https://www.abc.net.au/news/2026-12-20/two-people-charged-over-drouin-shooting/107317570",
-      "summary": "A teenager and a man have been charged after an allegedly targeted shooting in Drouin this month.",
-      "publishedAt": "2026-12-20T01:22:05+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:44:22.482900+00:00",
-      "publishedAtLocal": "2026-12-20T12:22:05+11:00",
-      "fetchedAtLocal": "2026-12-22T12:44:22.482900+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "828ce4dabca641b5a953bc6ab0a8db3b",
-      "title": "Molly Picklum wins back-to-back surfing world championships at Hawaii Pipe Classic",
-      "link": "https://www.abc.net.au/news/2026-12-20/molly-picklum-wins-surfing-world-championship/107521122",
-      "summary": "Australian Molly Picklum has won her second-straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.",
-      "publishedAt": "2026-12-20T01:04:41+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:43:03.941882+00:00",
-      "publishedAtLocal": "2026-12-20T12:04:41+11:00",
-      "fetchedAtLocal": "2026-12-22T12:43:03.941882+11:00",
+      "fetchedAtLocal": "2026-12-22T20:14:49.166484+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2124,9 +2316,9 @@
       "summary": "Roger Cook sits down for an interview with ABC's state political reporter Courtney Withers and reflects on 2026, his toughest year as premier.",
       "publishedAt": "2026-12-20T00:15:20+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:44:18.962099+00:00",
+      "fetchedAt": "2026-12-22T09:23:36.804914+00:00",
       "publishedAtLocal": "2026-12-20T11:15:20+11:00",
-      "fetchedAtLocal": "2026-12-22T12:44:18.962099+11:00",
+      "fetchedAtLocal": "2026-12-22T20:23:36.804914+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2140,9 +2332,9 @@
       "summary": "Travis Head and Matt Renshaw reach stumps unscathed but Australia endures a horror day of injuries on day four in Adelaide.",
       "publishedAt": "2026-12-20T00:08:01+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:52:06.924267+00:00",
+      "fetchedAt": "2026-12-22T09:25:06.209986+00:00",
       "publishedAtLocal": "2026-12-20T11:08:01+11:00",
-      "fetchedAtLocal": "2026-12-22T12:52:06.924267+11:00",
+      "fetchedAtLocal": "2026-12-22T20:25:06.209986+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2156,9 +2348,9 @@
       "summary": "West Australian grain farmers are on track to produce just over 23 million tonnes this season, despite low rainfall and concerns over the supply of diesel and fertiliser.",
       "publishedAt": "2026-12-20T00:02:34+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:39.858128+00:00",
+      "fetchedAt": "2026-12-22T09:13:55.016268+00:00",
       "publishedAtLocal": "2026-12-20T11:02:34+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:39.858128+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:55.016268+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2172,25 +2364,9 @@
       "summary": "Ousted Israeli leader Benjamin Netanyahu is urging his supporters to continue demonstrating until Prime Minister Gadi Eisenkot's new coalition government has been brought down.",
       "publishedAt": "2026-12-19T23:51:49+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:48:11.967547+00:00",
+      "fetchedAt": "2026-12-22T09:14:12.907020+00:00",
       "publishedAtLocal": "2026-12-20T10:51:49+11:00",
-      "fetchedAtLocal": "2026-12-22T12:48:11.967547+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "31703727997f2b4a3992b47540fb72cb",
-      "title": "Anti-government protesters clash with police in Tel Aviv",
-      "link": "https://www.abc.net.au/news/2026-12-20/anti-government-protesters-clash-with-police-in-tel-aviv/107521056",
-      "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
-      "publishedAt": "2026-12-19T23:50:43.000Z",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:43:24.276356+00:00",
-      "publishedAtLocal": "2026-12-20T10:50:43+11:00",
-      "fetchedAtLocal": "2026-12-22T12:43:24.276356+11:00",
+      "fetchedAtLocal": "2026-12-22T20:14:12.907020+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2204,9 +2380,9 @@
       "summary": "Aged care providers in the New South Wales Southern Highlands say losing on-call GPs in January could mean more ambulance trips to hospital for frail residents.",
       "publishedAt": "2026-12-19T23:44:57+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:12.905538+00:00",
+      "fetchedAt": "2026-12-22T09:13:24.459142+00:00",
       "publishedAtLocal": "2026-12-20T10:44:57+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:12.905538+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:24.459142+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2220,9 +2396,9 @@
       "summary": "A rain-affected Sydney BBL derby ends with a contentious decision over a wide delivery as the Thunder sneak home against the Sixers.",
       "publishedAt": "2026-12-19T23:28:10+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:44:15.961788+00:00",
+      "fetchedAt": "2026-12-22T09:21:10.765017+00:00",
       "publishedAtLocal": "2026-12-20T10:28:10+11:00",
-      "fetchedAtLocal": "2026-12-22T12:44:15.961788+11:00",
+      "fetchedAtLocal": "2026-12-22T20:21:10.765017+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2236,9 +2412,9 @@
       "summary": "The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.",
       "publishedAt": "2026-12-19T23:12:39+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:29.174171+00:00",
+      "fetchedAt": "2026-12-22T09:13:31.093378+00:00",
       "publishedAtLocal": "2026-12-20T10:12:39+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:29.174171+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:31.093378+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2252,25 +2428,9 @@
       "summary": "A Canberra eatery has apologised after its use of AI resulted in the altering of guests and staff's identities, including a customer's ethnicity, in images on social media.",
       "publishedAt": "2026-12-19T23:05:35+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:38.861127+00:00",
+      "fetchedAt": "2026-12-22T09:13:45.614068+00:00",
       "publishedAtLocal": "2026-12-20T10:05:35+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:38.861127+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "d76f08ed1fb52d9c7a536a65ec8469ea",
-      "title": "Love story: The mother and son creating connection for others at Christmas",
-      "link": "https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092",
-      "summary": "In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.",
-      "publishedAt": "2026-12-19T23:00:00+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:36:54.807485+00:00",
-      "publishedAtLocal": "2026-12-20T10:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:36:54.807485+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:45.614068+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2284,9 +2444,25 @@
       "summary": "This beautiful slice has the flavours of the viral Brazilian sweet bala baiana but is simpler to make because the glassy burnt toffee is done in one easy pour.",
       "publishedAt": "2026-12-19T23:00:00.000Z",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:20.465254+00:00",
+      "fetchedAt": "2026-12-22T09:19:06.037641+00:00",
       "publishedAtLocal": "2026-12-20T10:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:20.465254+11:00",
+      "fetchedAtLocal": "2026-12-22T20:19:06.037641+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "d76f08ed1fb52d9c7a536a65ec8469ea",
+      "title": "Love story: The mother and son creating connection for others at Christmas",
+      "link": "https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092",
+      "summary": "In 2008, Susie and her son Cam organised their first Christmas lunch on the Gold Coast to share love and connection with 200 people who were doing it tough or would otherwise have spent the day alone. This year, they expect 2,000 people to attend what's become an annual festival.",
+      "publishedAt": "2026-12-19T23:00:00+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:22:59.135137+00:00",
+      "publishedAtLocal": "2026-12-20T10:00:00+11:00",
+      "fetchedAtLocal": "2026-12-22T20:22:59.135137+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2300,9 +2476,9 @@
       "summary": "The Catholic Diocese of Darwin says it has been forced to install a large fence around its historic CBD cathedral, as the Top End city grapples with ongoing antisocial behaviour.",
       "publishedAt": "2026-12-19T22:41:43+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:47.919382+00:00",
+      "fetchedAt": "2026-12-22T09:13:57.085674+00:00",
       "publishedAtLocal": "2026-12-20T09:41:43+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:47.919382+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:57.085674+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2316,9 +2492,9 @@
       "summary": "A new wave of AI toys are being marketed ahead of Christmas, raising concerns about the potential for serious invasions of privacy.",
       "publishedAt": "2026-12-19T22:35:21+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:36.945512+00:00",
+      "fetchedAt": "2026-12-22T09:13:53.962406+00:00",
       "publishedAtLocal": "2026-12-20T09:35:21+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:36.945512+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:53.962406+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2332,9 +2508,9 @@
       "summary": "Mothers giving birth in public hospitals are regularly denied the option of having their partner or support person stay overnight, with hospitals citing their visiting hours policy. But some are questioning if that's best practice.",
       "publishedAt": "2026-12-19T22:32:27+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:06.944199+00:00",
+      "fetchedAt": "2026-12-22T09:13:19.326701+00:00",
       "publishedAtLocal": "2026-12-20T09:32:27+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:06.944199+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:19.326701+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2342,15 +2518,15 @@
       ]
     },
     {
-      "id": "2fa2887b08f98d77ff9c2e36bda664a7",
-      "title": "Top Democrats condemn US approval of nearly $US7 billion weapons sale to Israel",
-      "link": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944",
-      "summary": "The Trump administration approves $US7.7 billion in arms sales to four countries including Israel and the UAE, despite congressional objections.",
-      "publishedAt": "2026-12-19T22:16:42+00:00",
+      "id": "11295fe949c9402092a3cd8f424ddcc6",
+      "title": "Three-week closure of Brisbane's Story Bridge raises concerns among business owners and motorists",
+      "link": "https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978",
+      "summary": "The three-week closure of Brisbane's Story Bridge has been labelled \"short-sighted\" by a local business owner, while others have raised concerns about having to pay tolls.",
+      "publishedAt": "2026-12-19T21:06:19+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:01.367572+00:00",
-      "publishedAtLocal": "2026-12-20T09:16:42+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:01.367572+11:00",
+      "fetchedAt": "2026-12-22T09:19:31.804270+00:00",
+      "publishedAtLocal": "2026-12-20T08:06:19+11:00",
+      "fetchedAtLocal": "2026-12-22T20:19:31.804270+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2364,9 +2540,9 @@
       "summary": "When night falls and baking summer temperatures drop to a bearable level in the Indigenous community of Amoonguna, south of Alice Springs, groups of children wander the streets.",
       "publishedAt": "2026-12-19T21:04:49+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:43.269835+00:00",
+      "fetchedAt": "2026-12-22T09:20:38.420385+00:00",
       "publishedAtLocal": "2026-12-20T08:04:49+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:43.269835+11:00",
+      "fetchedAtLocal": "2026-12-22T20:20:38.420385+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2380,9 +2556,9 @@
       "summary": "A paramedic has detailed the \"traumatic experience\" of being told to \"dump\" a patient in the Launceston General Hospital's emergency department and \"run\" without a full handover.",
       "publishedAt": "2026-12-19T20:59:35+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:11.930752+00:00",
+      "fetchedAt": "2026-12-22T09:13:26.547239+00:00",
       "publishedAtLocal": "2026-12-20T07:59:35+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:11.930752+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:26.547239+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2396,9 +2572,9 @@
       "summary": "With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.",
       "publishedAt": "2026-12-19T20:54:14+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:51:27.953803+00:00",
+      "fetchedAt": "2026-12-22T09:15:20.854671+00:00",
       "publishedAtLocal": "2026-12-20T07:54:14+11:00",
-      "fetchedAtLocal": "2026-12-22T12:51:27.953803+11:00",
+      "fetchedAtLocal": "2026-12-22T20:15:20.854671+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2412,9 +2588,9 @@
       "summary": "A \"terrible injustice\" in the 19th century is finally exposed in a cemetery in central Victoria.",
       "publishedAt": "2026-12-19T19:35:24+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:49:00.373664+00:00",
+      "fetchedAt": "2026-12-22T09:15:10.467131+00:00",
       "publishedAtLocal": "2026-12-20T06:35:24+11:00",
-      "fetchedAtLocal": "2026-12-22T12:49:00.373664+11:00",
+      "fetchedAtLocal": "2026-12-22T20:15:10.467131+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2422,47 +2598,15 @@
       ]
     },
     {
-      "id": "79b58fb5c32d9f8e0a2caf7ecb406e57",
-      "title": "Houthis and Saudi-led coalition exchange strikes in Yemen conflict",
-      "link": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660",
-      "summary": "Seven people are dead after Saudi-led strikes on Yemen's capital, as Houthi forces launch attacks on the Saudi power grid.",
-      "publishedAt": "2026-12-19T19:28:03+00:00",
+      "id": "33a55a61be64c6ad30cfbc0a1ea393de",
+      "title": "Terror attack fears persist despite antisemitism, social cohesion royal commission findings",
+      "link": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820",
+      "summary": "As governments and institutions work to implement the recommendations of the royal commission on antisemitism, a prominent Jewish Australian says safety remains one of his community’s top concerns.",
+      "publishedAt": "2026-12-19T19:33:35+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:50:10.078915+00:00",
-      "publishedAtLocal": "2026-12-20T06:28:03+11:00",
-      "fetchedAtLocal": "2026-12-22T12:50:10.078915+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "176b88abe456b70cdedfafddcb807c43",
-      "title": "Coroner to hand down findings following inquest into William Tyrrell's disappearance",
-      "link": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968",
-      "summary": "After more than a decade, this week could finally provide some answers to one of the country's most baffling mysteries.",
-      "publishedAt": "2026-12-19T19:21:16+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:46:55.800765+00:00",
-      "publishedAtLocal": "2026-12-20T06:21:16+11:00",
-      "fetchedAtLocal": "2026-12-22T12:46:55.800765+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "a20055f9640116318e0184c7e7bc05ad",
-      "title": "Romania blames Russia for drone strikes on ships in the Black Sea",
-      "link": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
-      "summary": "Romania's president accuses Russia of launching drone attacks on three commercial ships in the Black Sea.",
-      "publishedAt": "2026-12-19T18:51:13+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:43:01.998098+00:00",
-      "publishedAtLocal": "2026-12-20T05:51:13+11:00",
-      "fetchedAtLocal": "2026-12-22T12:43:01.998098+11:00",
+      "fetchedAt": "2026-12-22T09:20:30.690075+00:00",
+      "publishedAtLocal": "2026-12-20T06:33:35+11:00",
+      "fetchedAtLocal": "2026-12-22T20:20:30.690075+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2476,9 +2620,9 @@
       "summary": "Matthew Dellavedova may not be the most famous athlete with his name, but when it comes to work ethic and success, he's in the same league as the all-time greats.",
       "publishedAt": "2026-12-19T18:43:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:40.753390+00:00",
+      "fetchedAt": "2026-12-22T09:12:17.342983+00:00",
       "publishedAtLocal": "2026-12-20T05:43:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:40.753390+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:17.342983+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2492,9 +2636,9 @@
       "summary": "New Australian game Loftia was built on naive ambitions and a vibrant social media community.",
       "publishedAt": "2026-12-19T18:30:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:08.637412+00:00",
+      "fetchedAt": "2026-12-22T09:10:24.104529+00:00",
       "publishedAtLocal": "2026-12-20T05:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:08.637412+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:24.104529+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2508,9 +2652,9 @@
       "summary": "The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.",
       "publishedAt": "2026-12-19T18:30:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:02.275563+00:00",
+      "fetchedAt": "2026-12-22T09:11:00.106930+00:00",
       "publishedAtLocal": "2026-12-20T05:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:02.275563+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:00.106930+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2524,9 +2668,9 @@
       "summary": "Did you miss me? Kidding, I don't care either way. Time to put your trivia knowledge to the test.",
       "publishedAt": "2026-12-19T18:30:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:52.580004+00:00",
+      "fetchedAt": "2026-12-22T09:21:20.473286+00:00",
       "publishedAtLocal": "2026-12-20T05:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:52.580004+11:00",
+      "fetchedAtLocal": "2026-12-22T20:21:20.473286+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2540,9 +2684,9 @@
       "summary": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.",
       "publishedAt": "2026-12-19T18:00:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:37:08.068151+00:00",
+      "fetchedAt": "2026-12-22T09:10:37.816793+00:00",
       "publishedAtLocal": "2026-12-20T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:37:08.068151+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:37.816793+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2556,9 +2700,9 @@
       "summary": "New documents shed light on the costs associated with Australia's opaque offshore detention program with Naoero.",
       "publishedAt": "2026-12-19T18:00:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:34.798568+00:00",
+      "fetchedAt": "2026-12-22T09:11:30.586346+00:00",
       "publishedAtLocal": "2026-12-20T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:34.798568+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:30.586346+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2572,9 +2716,9 @@
       "summary": "While social isolation is on the rise, neighbours in this apartment complex have created a village.",
       "publishedAt": "2026-12-19T18:00:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:26.111657+00:00",
+      "fetchedAt": "2026-12-22T09:13:38.493899+00:00",
       "publishedAtLocal": "2026-12-20T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:26.111657+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:38.493899+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2588,41 +2732,9 @@
       "summary": "Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.",
       "publishedAt": "2026-12-19T18:00:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:41.999908+00:00",
+      "fetchedAt": "2026-12-22T09:13:44.536087+00:00",
       "publishedAtLocal": "2026-12-20T05:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:41.999908+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "9f070368ca90ee3633abcda65d303371",
-      "title": "Ukrainian authorities charge suspect in deadly car bombing as Russia and Ukraine trade strikes",
-      "link": "https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618",
-      "summary": "Ukrainian authorities have charged a 66-year-old man suspected of planting a car bomb that killed four people, including a decorated Ukrainian commander.",
-      "publishedAt": "2026-12-19T15:31:49+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:46:23.728741+00:00",
-      "publishedAtLocal": "2026-12-20T02:31:49+11:00",
-      "fetchedAtLocal": "2026-12-22T12:46:23.728741+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "2c036f53619a83e1d02de7957b9f7c39",
-      "title": "Prince William likely to visit Australia for Earthshot Prize 2027",
-      "link": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
-      "summary": "The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move.",
-      "publishedAt": "2026-12-19T13:01:16+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:46:50.726004+00:00",
-      "publishedAtLocal": "2026-12-20T00:01:16+11:00",
-      "fetchedAtLocal": "2026-12-22T12:46:50.726004+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:44.536087+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2636,9 +2748,25 @@
       "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
       "publishedAt": "2026-12-19T13:01:16.000Z",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:50:18.953922+00:00",
+      "fetchedAt": "2026-12-22T09:16:49.496559+00:00",
       "publishedAtLocal": "2026-12-20T00:01:16+11:00",
-      "fetchedAtLocal": "2026-12-22T12:50:18.953922+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:49.496559+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "2c036f53619a83e1d02de7957b9f7c39",
+      "title": "Prince William likely to visit Australia for Earthshot Prize 2027",
+      "link": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
+      "summary": "The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move.",
+      "publishedAt": "2026-12-19T13:01:16+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:23:26.173368+00:00",
+      "publishedAtLocal": "2026-12-20T00:01:16+11:00",
+      "fetchedAtLocal": "2026-12-22T20:23:26.173368+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2652,9 +2780,9 @@
       "summary": "The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.",
       "publishedAt": "2026-12-19T11:37:12+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:20.375815+00:00",
+      "fetchedAt": "2026-12-22T09:22:44.520851+00:00",
       "publishedAtLocal": "2026-12-19T22:37:12+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:20.375815+11:00",
+      "fetchedAtLocal": "2026-12-22T20:22:44.520851+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2668,9 +2796,9 @@
       "summary": "Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three of the second Test.",
       "publishedAt": "2026-12-19T08:50:09+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:18.315855+00:00",
+      "fetchedAt": "2026-12-22T09:19:11.198532+00:00",
       "publishedAtLocal": "2026-12-19T19:50:09+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:18.315855+11:00",
+      "fetchedAtLocal": "2026-12-22T20:19:11.198532+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2684,9 +2812,9 @@
       "summary": "Test centuries are expected of Travis Head in Adelaide, and yet again the hometown hero delivered, but Josh Inglis's patient and resilient 99 might prove just as important.",
       "publishedAt": "2026-12-19T08:40:46+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:10.289897+00:00",
+      "fetchedAt": "2026-12-22T09:12:25.848645+00:00",
       "publishedAtLocal": "2026-12-19T19:40:46+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:10.289897+11:00",
+      "fetchedAtLocal": "2026-12-22T20:12:25.848645+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2694,47 +2822,15 @@
       ]
     },
     {
-      "id": "e3641458423a0da3f8ff565191d7d557",
-      "title": "Police extradite alleged Top End gun trafficker from Perth",
-      "link": "https://www.abc.net.au/news/2026-12-19/police-extradite-43-year-old-man-perth-darwin-firearms-offences/107519978",
-      "summary": "The 43-year-old man arrived on a flight from Perth to Darwin on Saturday afternoon, where he was frogmarched off the plane.",
-      "publishedAt": "2026-12-19T06:37:52+00:00",
+      "id": "159ba102882769268e37019d9251ff43",
+      "title": "Australia's space sector disappointed by government's failure to agree terms for spaceflight",
+      "link": "https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688",
+      "summary": "The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.",
+      "publishedAt": "2026-12-19T07:25:07+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:46:43.656099+00:00",
-      "publishedAtLocal": "2026-12-19T17:37:52+11:00",
-      "fetchedAtLocal": "2026-12-22T12:46:43.656099+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "9ed5436a04f211c3d832e869738b99a3",
-      "title": "British PM wants to scrap House of Lords after 700 years. Here's what that means",
-      "link": "https://www.abc.net.au/news/2026-12-19/pm-andy-burnham-axes-uk-house-of-lords/107520072",
-      "summary": "If British PM Andy Burnham has his way, the House of Lords, considered either a pillar of parliamentary democracy or a relic of a feudal past, will be replaced by an elected senate by the end of the decade.",
-      "publishedAt": "2026-12-19T04:37:52+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:49:43.648849+00:00",
-      "publishedAtLocal": "2026-12-19T15:37:52+11:00",
-      "fetchedAtLocal": "2026-12-22T12:49:43.648849+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "0a1850f735f17d805d8d4603f812415c",
-      "title": "Female Afghan entrepreneurs are defying Taliban work restrictions",
-      "link": "https://www.abc.net.au/news/2026-12-19/afghan-women-businesses-defy-taliban-restrictions-take-risks/107510956",
-      "summary": "Under an increasingly repressive Taliban regime, women are finding creative ways to earn a living.",
-      "publishedAt": "2026-12-19T04:06:56+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:51:42.279287+00:00",
-      "publishedAtLocal": "2026-12-19T15:06:56+11:00",
-      "fetchedAtLocal": "2026-12-22T12:51:42.279287+11:00",
+      "fetchedAt": "2026-12-22T09:23:00.081427+00:00",
+      "publishedAtLocal": "2026-12-19T18:25:07+11:00",
+      "fetchedAtLocal": "2026-12-22T20:23:00.081427+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2748,9 +2844,25 @@
       "summary": "Northern Territory books have brought home some of Australia's biggest literary awards in 2026, with authors saying it's unsurprising audiences are falling under the spell of the NT's wild and unique stories.",
       "publishedAt": "2026-12-19T04:00:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:07.988734+00:00",
+      "fetchedAt": "2026-12-22T09:10:30.397819+00:00",
       "publishedAtLocal": "2026-12-19T15:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:07.988734+11:00",
+      "fetchedAtLocal": "2026-12-22T20:10:30.397819+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "abb5a691fd3ecbf1dbf601a3c85ef0c6",
+      "title": "The Australian Signals Directorate shared an example of voice phishing just weeks before the Sunshine Coast Council was targeted.",
+      "link": "https://www.abc.net.au/news/2026-12-19/australian-signals-directorate-posts-video-/107520050",
+      "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
+      "publishedAt": "2026-12-19T03:55:39.000Z",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:20:11.437409+00:00",
+      "publishedAtLocal": "2026-12-19T14:55:39+11:00",
+      "fetchedAtLocal": "2026-12-22T20:20:11.437409+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2764,9 +2876,9 @@
       "summary": "Follow the latest headlines from ABC News, Australia's most trusted media source, with live events, audio and on-demand video from the national broadcaster.",
       "publishedAt": "2026-12-19T03:01:53.000Z",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:45:25.413527+00:00",
+      "fetchedAt": "2026-12-22T09:22:24.921245+00:00",
       "publishedAtLocal": "2026-12-19T14:01:53+11:00",
-      "fetchedAtLocal": "2026-12-22T12:45:25.413527+11:00",
+      "fetchedAtLocal": "2026-12-22T20:22:24.921245+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2780,9 +2892,25 @@
       "summary": "Rare hooded plover chicks begin to find their feet as their hotspots are inundated with tens of thousands of tourists.",
       "publishedAt": "2026-12-19T03:01:53+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:51:39.311712+00:00",
+      "fetchedAt": "2026-12-22T09:22:55.687063+00:00",
       "publishedAtLocal": "2026-12-19T14:01:53+11:00",
-      "fetchedAtLocal": "2026-12-22T12:51:39.311712+11:00",
+      "fetchedAtLocal": "2026-12-22T20:22:55.687063+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "a13f0fb0dbcbf87f60a4a160213f1fd2",
+      "title": "End of an era as David Jones stores close in Perth and Canberra",
+      "link": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932",
+      "summary": "David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.",
+      "publishedAt": "2026-12-19T02:41:37+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:21:22.375327+00:00",
+      "publishedAtLocal": "2026-12-19T13:41:37+11:00",
+      "fetchedAtLocal": "2026-12-22T20:21:22.375327+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2796,25 +2924,9 @@
       "summary": "Onshore fuel requirements for importers and refiners will return to normal in February, and be lifted by two to three days in July, the energy minister has announced, as he expresses confidence fuel will be secure for Christmas.",
       "publishedAt": "2026-12-19T02:05:52+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:28.978235+00:00",
+      "fetchedAt": "2026-12-22T09:11:39.466979+00:00",
       "publishedAtLocal": "2026-12-19T13:05:52+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:28.978235+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "08fd5bae56950061a96b1d7e9b06063e",
-      "title": "Two dead after fatal crash on notorious stretch of Victoria's Western Highway",
-      "link": "https://www.abc.net.au/news/2026-12-19/fatal-crash-western-highway-near-stawell/107519796",
-      "summary": "Emergency services were called to the collision at Deep Lead on Saturday morning.",
-      "publishedAt": "2026-12-19T02:04:12+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:41:05.167325+00:00",
-      "publishedAtLocal": "2026-12-19T13:04:12+11:00",
-      "fetchedAtLocal": "2026-12-22T12:41:05.167325+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:39.466979+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2828,9 +2940,9 @@
       "summary": "Six friends disenchanted with the housing market bought a whole apartment block to hack the system. Five years on, here's how it all panned out.",
       "publishedAt": "2026-12-19T02:00:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:23.076329+00:00",
+      "fetchedAt": "2026-12-22T09:16:14.864051+00:00",
       "publishedAtLocal": "2026-12-19T13:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:23.076329+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:14.864051+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2844,25 +2956,9 @@
       "summary": "Labor MPs urge their political rivals not to play politics with the findings of the Royal Commission on Antisemitism and Social Cohesion after it endorsed several policies previously opposed by the Coalition and state governments.",
       "publishedAt": "2026-12-19T01:09:22+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:40.065130+00:00",
+      "fetchedAt": "2026-12-22T09:11:34.508573+00:00",
       "publishedAtLocal": "2026-12-19T12:09:22+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:40.065130+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "6d2f578ad5dfc2ebecf8bf4380648280",
-      "title": "Queensland boy, 13, kept confined over concerns he would commit sexual assaults or be shot by police",
-      "link": "https://www.abc.net.au/news/2026-12-19/queensland-boy-13-confined-sexual-assualt-public-safety-concerns/107503976",
-      "summary": "A tribunal has upheld the Queensland child safety department's decision to keep a teenage boy in \"restrictive\" confinement in his care home because of concerns that he would commit sexual assaults, run onto train tracks or be shot by police.",
-      "publishedAt": "2026-12-19T00:58:17+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:44:50.279433+00:00",
-      "publishedAtLocal": "2026-12-19T11:58:17+11:00",
-      "fetchedAtLocal": "2026-12-22T12:44:50.279433+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:34.508573+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2876,25 +2972,9 @@
       "summary": "The special forces soldier was acquitted on additional charges, including allegations he used insider knowledge to win $560,000 by betting on the Venezuelan leader's capture.",
       "publishedAt": "2026-12-19T00:42:52+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:50:03.177062+00:00",
+      "fetchedAt": "2026-12-22T09:24:36.913594+00:00",
       "publishedAtLocal": "2026-12-19T11:42:52+11:00",
-      "fetchedAtLocal": "2026-12-22T12:50:03.177062+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "02ba4820fe598cf989f26840dff047c0",
-      "title": "Police wanted driver in fatal Stuart Highway crash prosecuted for hit-and-run, inquest hears",
-      "link": "https://www.abc.net.au/news/2026-12-19/inquest-truck-driver-fatal-pedestrian-strike-stuart-highway-nt/107509130",
-      "summary": "Northern Territory police wanted the driver of a truck that struck and killed a 23-year-old Aboriginal man on the Stuart Highway in 2024 prosecuted for a hit-and-run, a coronial inquest has heard.",
-      "publishedAt": "2026-12-19T00:31:42+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:52:00.787651+00:00",
-      "publishedAtLocal": "2026-12-19T11:31:42+11:00",
-      "fetchedAtLocal": "2026-12-22T12:52:00.787651+11:00",
+      "fetchedAtLocal": "2026-12-22T20:24:36.913594+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2908,9 +2988,9 @@
       "summary": "Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings to end day three of the second Test in Adelaide.",
       "publishedAt": "2026-12-19T00:07:50+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:43:11.719317+00:00",
+      "fetchedAt": "2026-12-22T09:22:42.795118+00:00",
       "publishedAtLocal": "2026-12-19T11:07:50+11:00",
-      "fetchedAtLocal": "2026-12-22T12:43:11.719317+11:00",
+      "fetchedAtLocal": "2026-12-22T20:22:42.795118+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2924,9 +3004,9 @@
       "summary": "A disabled WA man's care provider says his case highlights a lack of support within the justice system.",
       "publishedAt": "2026-12-19T00:02:35+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:40:30.297777+00:00",
+      "fetchedAt": "2026-12-22T09:13:20.045950+00:00",
       "publishedAtLocal": "2026-12-19T11:02:35+11:00",
-      "fetchedAtLocal": "2026-12-22T12:40:30.297777+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:20.045950+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2940,9 +3020,9 @@
       "summary": "The deep south in the United States and rural Queensland have a lot in common, including becoming sought-after destinations for data centre developers.",
       "publishedAt": "2026-12-18T23:31:44+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:44:52.271299+00:00",
+      "fetchedAt": "2026-12-22T09:16:07.536913+00:00",
       "publishedAtLocal": "2026-12-19T10:31:44+11:00",
-      "fetchedAtLocal": "2026-12-22T12:44:52.271299+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:07.536913+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2956,9 +3036,9 @@
       "summary": "Combining sweet, juicy peaches with salty halloumi and crunchy summer beans makes this robust salad a textural and flavour delight and a meal in itself.",
       "publishedAt": "2026-12-18T23:00:00.000Z",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:49:46.866055+00:00",
+      "fetchedAt": "2026-12-22T09:17:14.155745+00:00",
       "publishedAtLocal": "2026-12-19T10:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:49:46.866055+11:00",
+      "fetchedAtLocal": "2026-12-22T20:17:14.155745+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2972,9 +3052,9 @@
       "summary": "They are two simple ingredients but they come together to make one of the world's greatest desserts, mango sticky rice.",
       "publishedAt": "2026-12-18T22:39:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:51:40.086793+00:00",
+      "fetchedAt": "2026-12-22T09:15:56.125041+00:00",
       "publishedAtLocal": "2026-12-19T09:39:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:51:40.086793+11:00",
+      "fetchedAtLocal": "2026-12-22T20:15:56.125041+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -2988,25 +3068,9 @@
       "summary": "Officials say the chance of a magnitude-8 tremor occurring within one week has risen to 1 per cent following Friday's earthquake.",
       "publishedAt": "2026-12-18T22:34:31+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:50.574363+00:00",
+      "fetchedAt": "2026-12-22T09:11:47.372361+00:00",
       "publishedAtLocal": "2026-12-19T09:34:31+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:50.574363+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "1371eae4df91945e3dbfa6b25b4a70d2",
-      "title": "Rex Wallman wants to know what happened to his sister 54 years ago",
-      "link": "https://www.abc.net.au/news/2026-12-19/brother-of-marilyn-wallman-appears-as-court-advocate/107510294",
-      "summary": "From builder to court advocate, a scared boy grew up and now he's the one asking questions about what happened to his sister.",
-      "publishedAt": "2026-12-18T22:03:07+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:46:14.710695+00:00",
-      "publishedAtLocal": "2026-12-19T09:03:07+11:00",
-      "fetchedAtLocal": "2026-12-22T12:46:14.710695+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:47.372361+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -3020,9 +3084,9 @@
       "summary": "The Taroona High School students have pulled more than 3,000 northern Pacific seastars from the Derwent Estuary, as they learn about environmental issues and invasive species.",
       "publishedAt": "2026-12-18T21:51:00+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:44:45.084545+00:00",
+      "fetchedAt": "2026-12-22T09:21:11.746186+00:00",
       "publishedAtLocal": "2026-12-19T08:51:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:44:45.084545+11:00",
+      "fetchedAtLocal": "2026-12-22T20:21:11.746186+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -3036,9 +3100,9 @@
       "summary": "A long-serving Bendigo obstetrician and gynaecologist has been suspended from practising medicine, prompting a call from a central Victorian hospital for concerned patients to come forward.",
       "publishedAt": "2026-12-18T21:44:50+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:59.617657+00:00",
+      "fetchedAt": "2026-12-22T09:13:33.289821+00:00",
       "publishedAtLocal": "2026-12-19T08:44:50+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:59.617657+11:00",
+      "fetchedAtLocal": "2026-12-22T20:13:33.289821+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -3052,9 +3116,9 @@
       "summary": "Fresh food that otherwise would go to waste because it cannot get to Woolworths stores is being diverted to grateful food charities.",
       "publishedAt": "2026-12-18T21:34:51+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:42:31.170553+00:00",
+      "fetchedAt": "2026-12-22T09:17:53.885793+00:00",
       "publishedAtLocal": "2026-12-19T08:34:51+11:00",
-      "fetchedAtLocal": "2026-12-22T12:42:31.170553+11:00",
+      "fetchedAtLocal": "2026-12-22T20:17:53.885793+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -3068,9 +3132,9 @@
       "summary": "Luigi Mangione, who rose to global infamy after he killed a health insurance executive on a New York footpath, is jailed for federal stalking offences but still faces a state murder trial next year.",
       "publishedAt": "2026-12-18T21:32:48+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:44:27.165501+00:00",
+      "fetchedAt": "2026-12-22T09:16:33.718288+00:00",
       "publishedAtLocal": "2026-12-19T08:32:48+11:00",
-      "fetchedAtLocal": "2026-12-22T12:44:27.165501+11:00",
+      "fetchedAtLocal": "2026-12-22T20:16:33.718288+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -3084,9 +3148,25 @@
       "summary": "Nathan Tinkler's plans to buy back into a Hunter Valley mining project have been thwarted, but another potential buyer is circling.",
       "publishedAt": "2026-12-18T21:15:31+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:51:23.096784+00:00",
+      "fetchedAt": "2026-12-22T09:17:17.627533+00:00",
       "publishedAtLocal": "2026-12-19T08:15:31+11:00",
-      "fetchedAtLocal": "2026-12-22T12:51:23.096784+11:00",
+      "fetchedAtLocal": "2026-12-22T20:17:17.627533+11:00",
+      "localTimezone": "Australia/Sydney",
+      "sourceCategory": "News",
+      "sourceCategories": [
+        "News"
+      ]
+    },
+    {
+      "id": "f9f47422a6157a95ef78a359f11b9fb0",
+      "title": "Hobart's Macquarie Point stadium costs: The knowns and unknowns",
+      "link": "https://www.abc.net.au/news/2026-12-19/macquarie-point-stadium-costs-what-we-know/107515808",
+      "summary": "Hobart's Macquarie Point stadium contract has been signed, but there are still plenty of unknowns over funding, interest repayments and the project's broader impact.",
+      "publishedAt": "2026-12-18T21:09:45+00:00",
+      "source": "ABC News",
+      "fetchedAt": "2026-12-22T09:23:09.804992+00:00",
+      "publishedAtLocal": "2026-12-19T08:09:45+11:00",
+      "fetchedAtLocal": "2026-12-22T20:23:09.804992+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -3100,9 +3180,9 @@
       "summary": "A stalled gun buyback scheme introduced in the wake of last year's terror attack at Bondi has been supported by royal commissioner Virginia Bell, who offered pointed remarks for critics.",
       "publishedAt": "2026-12-18T21:09:19+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:38:27.182138+00:00",
+      "fetchedAt": "2026-12-22T09:11:32.797648+00:00",
       "publishedAtLocal": "2026-12-19T08:09:19+11:00",
-      "fetchedAtLocal": "2026-12-22T12:38:27.182138+11:00",
+      "fetchedAtLocal": "2026-12-22T20:11:32.797648+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
@@ -3116,89 +3196,9 @@
       "summary": "A proposal to rename K'gari may have exposed a Queensland LNP government keen to head off One Nation, writes Alex Brewster.",
       "publishedAt": "2026-12-18T21:06:55+00:00",
       "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:51:02.118716+00:00",
+      "fetchedAt": "2026-12-22T09:15:05.922343+00:00",
       "publishedAtLocal": "2026-12-19T08:06:55+11:00",
-      "fetchedAtLocal": "2026-12-22T12:51:02.118716+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "666bd8f6ca154bbbe6b60e9241bd3afe",
-      "title": "Pressure mounts for critical incident answers as murderer sentenced",
-      "link": "https://www.abc.net.au/news/2026-12-19/murder-sentence-as-pressure-mounts-for-critical-incident-answers/107484040",
-      "summary": "A victim's grieving family cannot help but dwell on whether \"things could have been different\" if police had responded sooner.",
-      "publishedAt": "2026-12-18T20:30:00+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:48:51.328818+00:00",
-      "publishedAtLocal": "2026-12-19T07:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:48:51.328818+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "fd1d0249a8e6a9443c8721d6dfba8f08",
-      "title": "Australia and Sri Lanka second ODI rained out as team staff assist collapsed groundskeeper",
-      "link": "https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542",
-      "summary": "A member of the ground staff in Dambulla is assisted by Australia and Sri Lanka team staff after collapsing on the field during a rained-out second ODI.",
-      "publishedAt": "2026-12-18T20:14:22+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:41:00.881810+00:00",
-      "publishedAtLocal": "2026-12-19T07:14:22+11:00",
-      "fetchedAtLocal": "2026-12-22T12:41:00.881810+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "c4b5d86806014cef74c72fb81cddab50",
-      "title": "Showers and storms for Queensland this weekend, uncertainty around tropical low",
-      "link": "https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994",
-      "summary": "The Bureau of Meteorology says to rethink your beach plans this weekend as most of Queensland can expect scattered showers and storms.",
-      "publishedAt": "2026-12-18T20:00:00+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:47:39.341317+00:00",
-      "publishedAtLocal": "2026-12-19T07:00:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:47:39.341317+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "9726bbe5fae64201df764a2a7eeef9e4",
-      "title": "Wine drinkers turn to low- or no-alcohol wine options this Christmas",
-      "link": "https://www.abc.net.au/news/2026-12-19/sales-of-no-or-low-alcohol-wine-increase-christmas/107510606",
-      "summary": "Christmas might be the season to eat, drink and be merry, but wine lovers are taking a more sober approach to their festive drinking.",
-      "publishedAt": "2026-12-18T19:30:00+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:43:25.415478+00:00",
-      "publishedAtLocal": "2026-12-19T06:30:00+11:00",
-      "fetchedAtLocal": "2026-12-22T12:43:25.415478+11:00",
-      "localTimezone": "Australia/Sydney",
-      "sourceCategory": "News",
-      "sourceCategories": [
-        "News"
-      ]
-    },
-    {
-      "id": "1d6fb7e227b82e5634c48f946096306d",
-      "title": "Australia's football giants' deafening silence on Simon Pearce and City Football Group",
-      "link": "https://www.abc.net.au/news/2026-12-19/simon-pearce-city-football-group-football-australia/107513822",
-      "summary": "Australia's football administrators are facing questions over their silence after a report delivered damning findings about one of the sport's most influential local figures.",
-      "publishedAt": "2026-12-18T19:26:44+00:00",
-      "source": "ABC News",
-      "fetchedAt": "2026-12-22T01:39:50.621688+00:00",
-      "publishedAtLocal": "2026-12-19T06:26:44+11:00",
-      "fetchedAtLocal": "2026-12-22T12:39:50.621688+11:00",
+      "fetchedAtLocal": "2026-12-22T20:15:05.922343+11:00",
       "localTimezone": "Australia/Sydney",
       "sourceCategory": "News",
       "sourceCategories": [
